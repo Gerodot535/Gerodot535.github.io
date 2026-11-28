@@ -62,7 +62,7 @@ const CHAPTERS = [
         ratioClass: 'ratio-1-1',
         placeholderTitle: 'NexusMatch Forge [Public Beta v1] — студия персонажей, миров и сценариев',
         placeholderText: 'Моё первое публичное расширение для SillyTavern: иллюстрированный разбор всех режимов, кнопочек и возможностей кузницы со ссылкой на установку.',
-        guideHref: 'nexus-match-forge.html',
+        guideHref: 'nexus-match-forge.html?v=1795873459151',
         repoHref: 'https://github.com/Gerodot535/st-nexus-match-forge',
     },
     {
