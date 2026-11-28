@@ -52,12 +52,13 @@ const CHAPTERS = [
         num: '05',
         title: 'Расширения',
         shortDesc: 'Авторские инструменты для карточек, лорбуков и блоков промпта',
-        status: 'Готовится',
+        status: 'Превью гида',
         art: 'assets/art/forge-astrolabe.jpg',
         artAlt: 'Латунная астролябия, резной ключ и теплый фонарь среди ночных фиалок',
         ratioClass: 'ratio-1-1',
-        placeholderTitle: 'Витрина расширений пока пуста',
-        placeholderText: 'Здесь появятся карточки NexusMatch Forge, Pocket Codex и Pocket Blocks со ссылками установки и финальными скриншотами.',
+        placeholderTitle: 'NexusMatch Forge — интерактивный путеводитель (превью)',
+        placeholderText: 'Подробный иллюстрированный разбор режимов, кнопочек и возможностей студии создания персонажей и миров.',
+        guideHref: 'nexus-match-forge.html',
     },
     {
         id: 'misc',
@@ -123,6 +124,7 @@ document.addEventListener('DOMContentLoaded', () => {
                     <div class="chapter-placeholder">
                         <strong>${chapter.placeholderTitle}</strong>
                         <span>${chapter.placeholderText}</span>
+                        ${chapter.guideHref ? `<div style="margin-top:14px"><a href="${chapter.guideHref}" class="enter-btn" style="text-decoration:none;width:auto;min-height:40px;padding:8px 18px;font-size:12.5px">Открыть путеводитель NexusMatch Forge</a></div>` : ''}
                     </div>
                 </div>
             </div>

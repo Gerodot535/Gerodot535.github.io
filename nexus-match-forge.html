@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexusMatch Forge — Путеводитель по расширению · Gerodot535</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="nmf-guide.css">
+</head>
+<body>
+    <div class="site-shell" id="guideTop">
+        <header class="topbar">
+            <div class="topbar-inner">
+                <a href="index.html" class="brand" title="Вернуться на главную страницу мастерской">
+                    <span class="brand-mark">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                            <polyline points="15 18 9 12 15 6"/>
+                        </svg>
+                    </span>
+                    <span>МАСТЕРСКАЯ</span>
+                </a>
+                <div class="topbar-actions">
+                    <button type="button" class="ghost-btn" id="guideThemeBtn" title="Переключить ночную и бумажную палитру">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                            <circle cx="12" cy="12" r="4"/>
+                            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+                        </svg>
+                        <span>Свет / Тьма</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <main class="container">
+            <section class="guide-hero" aria-label="О расширении NexusMatch Forge">
+                <div class="guide-hero-body">
+                    <div class="guide-badge-row">
+                        <span class="guide-badge">
+                            <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="12 2 15 8.5 22 9.3 17 14 18.2 21 12 17.7 5.8 21 7 14 2 9.3 9 8.5 12 2"/></svg>
+                            <span>SillyTavern Extension · v2.1.35-beta</span>
+                        </span>
+                        <span class="guide-badge">Превью интерактивного гида</span>
+                    </div>
+                    <h1 class="guide-h1">NexusMatch Forge — Студия живых персонажей, миров и сценариев</h1>
+                    <p class="guide-lead">
+                        Иллюстрированный путеводитель по всем режимам, кнопочкам и секретам кузницы. Оглавление ниже и любую главу можно сворачивать в один тап, переключать ночную и бумажную тему сверху, а любой постер — открывать во весь экран.
+                    </p>
+                    <div class="guide-toolbar">
+                        <button type="button" class="ghost-btn" id="expandAllBtn">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                                <polyline points="7 13 12 18 17 13"/><polyline points="7 6 12 11 17 6"/>
+                            </svg>
+                            <span>Развернуть все главы</span>
+                        </button>
+                        <button type="button" class="ghost-btn" id="collapseAllBtn">
+                            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                                <polyline points="17 11 12 6 7 11"/><polyline points="17 18 12 13 7 18"/>
+                            </svg>
+                            <span>Свернуть все главы</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- СВОРАЧИВАЕМОЕ ОГЛАВЛЕНИЕ ПОД СПОЙЛЕРОМ + ГИПЕРССЫЛКИ -->
+            <details class="toc-spoiler" id="tocDrawer" open>
+                <summary>
+                    <span class="toc-summary-left">
+                        <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                            <line x1="8" y1="6" x2="21" y2="6"/><line x1="8" y1="12" x2="21" y2="12"/><line x1="8" y1="18" x2="21" y2="18"/>
+                            <line x1="3" y1="6" x2="3.01" y2="6"/><line x1="3" y1="12" x2="3.01" y2="12"/><line x1="3" y1="18" x2="3.01" y2="18"/>
+                        </svg>
+                        <span>Оглавление путеводителя</span>
+                    </span>
+                    <span class="toc-summary-hint">
+                        <span>Нажмите, чтобы свернуть или развернуть</span>
+                        <svg class="chevron-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                    </span>
+                </summary>
+                <div class="toc-spoiler-body">
+                    <nav class="guide-toc-list" aria-label="Быстрый переход по главам">
+                        <a href="#ch-1" class="guide-toc-link" data-jump="ch-1">
+                            <span style="display:flex;gap:10px">
+                                <span class="guide-toc-num">01</span>
+                                <span>
+                                    <span class="guide-toc-title">Стартовый экран, Профиль и 8 видов анкет</span>
+                                    <span class="guide-toc-sub">Палитры, языки, Анти-Слоп, импорт шаблона из чара и Анкета</span>
+                                </span>
+                            </span>
+                        </a>
+                        <a href="#ch-2" class="guide-toc-link" data-jump="ch-2">
+                            <span style="display:flex;gap:10px">
+                                <span class="guide-toc-num">02</span>
+                                <span>
+                                    <span class="guide-toc-title">Арт-мастерская и связка с SillyImages</span>
+                                    <span class="guide-toc-sub">Откуда берутся портреты, авторы плагина и игра без артов</span>
+                                </span>
+                            </span>
+                        </a>
+                        <a href="#ch-3" class="guide-toc-link" data-jump="ch-3">
+                            <span style="display:flex;gap:10px">
+                                <span class="guide-toc-num">03</span>
+                                <span>
+                                    <span class="guide-toc-title">Первый режим: Свайпы Мультивселенной</span>
+                                    <span class="guide-toc-sub">Герои и целые миры без НПС, меню карточки и обучение стоп-листа</span>
+                                </span>
+                            </span>
+                        </a>
+                        <a href="#ch-4" class="guide-toc-link" data-jump="ch-4">
+                            <span style="display:flex;gap:10px">
+                                <span class="guide-toc-num">04</span>
+                                <span>
+                                    <span class="guide-toc-title">Второй режим: Гача и Алтарь Слияния</span>
+                                    <span class="guide-toc-sub">Свой баннер, Молитва тегов, редкости 1–5 звезд и синтез</span>
+                                </span>
+                            </span>
+                        </a>
+                        <a href="#ch-5" class="guide-toc-link" data-jump="ch-5">
+                            <span style="display:flex;gap:10px">
+                                <span class="guide-toc-num">05</span>
+                                <span>
+                                    <span class="guide-toc-title">Третий режим: Герой по фото (Vision)</span>
+                                    <span class="guide-toc-sub">Готовая карточка V2 из любого найденного или своего рисунка</span>
+                                </span>
+                            </span>
+                        </a>
+                        <a href="#ch-6" class="guide-toc-link" data-jump="ch-6">
+                            <span style="display:flex;gap:10px">
+                                <span class="guide-toc-num">06</span>
+                                <span>
+                                    <span class="guide-toc-title">Концепт-арт Бюро</span>
+                                    <span class="guide-toc-sub">Единый лист, серия деталей и умная передача текста в ИИ без фото</span>
+                                </span>
+                            </span>
+                        </a>
+                        <a href="#ch-7" class="guide-toc-link" data-jump="ch-7">
+                            <span style="display:flex;gap:10px">
+                                <span class="guide-toc-num">07</span>
+                                <span>
+                                    <span class="guide-toc-title">Единая Коллекция и Хранилище</span>
+                                    <span class="guide-toc-sub">Шесть аккуратных полок, где живут все пойманные образы и карты</span>
+                                </span>
+                            </span>
+                        </a>
+                        <a href="#ch-8" class="guide-toc-link" data-jump="ch-8">
+                            <span style="display:flex;gap:10px">
+                                <span class="guide-toc-num">08</span>
+                                <span>
+                                    <span class="guide-toc-title">Блиц-опрос с вариантами</span>
+                                    <span class="guide-toc-sub">Глубокая психология и тайны героя за минуту в один тап</span>
+                                </span>
+                            </span>
+                        </a>
+                        <div class="guide-toc-link is-soon">
+                            <span style="display:flex;gap:10px">
+                                <span class="guide-toc-num">09</span>
+                                <span>
+                                    <span class="guide-toc-title">Задумка и Перенос AU (готовится)</span>
+                                    <span class="guide-toc-sub">Создание из идеи и перенос готовых чаров Таверны в новый мир</span>
+                                </span>
+                            </span>
+                        </div>
+                        <div class="guide-toc-link is-soon">
+                            <span style="display:flex;gap:10px">
+                                <span class="guide-toc-num">10</span>
+                                <span>
+                                    <span class="guide-toc-title">Редактор карточек V2 (готовится)</span>
+                                    <span class="guide-toc-sub">Слоты, перевод ИИ, альт-сцены и сохранение в Таверну</span>
+                                </span>
+                            </span>
+                        </div>
+                        <div class="guide-toc-link is-soon">
+                            <span style="display:flex;gap:10px">
+                                <span class="guide-toc-num">11</span>
+                                <span>
+                                    <span class="guide-toc-title">Финал: Карта маршрутов (готовится)</span>
+                                    <span class="guide-toc-sub">Все комбинации этапов, включая сценарии без Гачи и без артов</span>
+                                </span>
+                            </span>
+                        </div>
+                    </nav>
+                </div>
+            </details>
+
+            <!-- ГЛАВЫ ГИДА -->
+            <div class="guide-chapters">
+
+                <!-- ГЛАВА 1 -->
+                <details class="chapter-drawer" id="ch-1" open>
+                    <summary>
+                        <span class="ch-head-left">
+                            <span class="ch-kicker">Глава 01 · Знакомство и старт</span>
+                            <span class="ch-name">Стартовый экран, палитры, Профиль, 8 видов анкет и Сюжетная анкета</span>
+                        </span>
+                        <svg class="chevron-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                    </summary>
+                    <div class="ch-content">
+                        <p><strong>NexusMatch Forge — когда создание персонажей и миров в SillyTavern перестаёт быть рутиной и превращается в чистое удовольствие!</strong></p>
+                        <p>Знакомо чувство, когда хочется нырнуть в свежую ролевую прямо сейчас, но при виде пустых полей анкеты опускаются руки, а чужие боты на сайтах кажутся картонными клонами? Кузница открывает прямо внутри Таверны целую авторскую студию персонажей, живых вселенных и сценариев.</p>
+                        
+                <figure class="poster-figure">
+                    <button type="button" class="poster-btn" data-zoom-src="assets/nmf/01_intake_hero_banner.webp" data-zoom-cap="Главный экран Студии и Сюжетной анкеты">
+                        <img src="assets/nmf/01_intake_hero_banner.webp" alt="Главный экран Студии и Сюжетной анкеты" loading="lazy">
+                    </button>
+                    <figcaption class="poster-caption">
+                        <span>Главный экран Студии и Сюжетной анкеты</span>
+                        <span class="zoom-hint"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg><span>Открыть крупно</span></span>
+                    </figcaption>
+                </figure>
+                        <p>Никакого кислотного неона и визуального шума: вас встречают <strong>13 спокойных книжных палитр</strong> — от матового угля с античным золотом и бархатного бордо до тёплой утренней бумаги с шалфеем, чтобы глаза отдыхали и днём, и глубокой ночью.</p>
+                        
+                <figure class="poster-figure">
+                    <button type="button" class="poster-btn" data-zoom-src="assets/nmf/02_studio_3_themes.webp" data-zoom-cap="Три примера из 13 встроенных книжных палитр Студии">
+                        <img src="assets/nmf/02_studio_3_themes.webp" alt="Три примера из 13 встроенных книжных палитр Студии" loading="lazy">
+                    </button>
+                    <figcaption class="poster-caption">
+                        <span>Три примера из 13 встроенных книжных палитр Студии</span>
+                        <span class="zoom-hint"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg><span>Открыть крупно</span></span>
+                    </figcaption>
+                </figure>
+
+                        <h3 class="ch-subhead">Шторка «Профиль, стиль и языки» — настройка почерка один раз</h3>
+                        
+                <figure class="poster-figure">
+                    <button type="button" class="poster-btn" data-zoom-src="assets/nmf/13_profile_formats_banner.webp" data-zoom-cap="Стартовый пульт: отправка через пресет, 8 видов анкет, импорт из чара, языки и Анти-Слоп">
+                        <img src="assets/nmf/13_profile_formats_banner.webp" alt="Стартовый пульт: отправка через пресет, 8 видов анкет, импорт из чара, языки и Анти-Слоп" loading="lazy">
+                    </button>
+                    <figcaption class="poster-caption">
+                        <span>Стартовый пульт: отправка через пресет, 8 видов анкет, импорт из чара, языки и Анти-Слоп</span>
+                        <span class="zoom-hint"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg><span>Открыть крупно</span></span>
+                    </figcaption>
+                </figure>
+                        <ul>
+                            <li><strong>Сохраняемые профили и умная отправка:</strong> отправляйте запросы прямо <strong>через ваш активный РП-пресет Таверны</strong> (его инструкции и стиль мышления помогают писать живее и обходить лишнюю цензуру, а чужие карточки и лорбуки открытого чата кузница вырезает автоматически!) либо через строгую JSON-схему.</li>
+                            <li><strong>Три независимых языка:</strong> хотите листать анкеты, Гачу и Блиц на <strong>русском</strong>, а саму карточку V2 и первое сообщение собирать сразу на <strong>English</strong> ради экономии токенов (и по желанию в один тап добавлять переводной <strong>+1 альт</strong> на родном языке)? Просто впишите нужные языки своими словами.</li>
+                            <li><strong>Литературный почерк и свои правила разметки:</strong> выбирайте подачу сцены (книжный фанфик-стиль, РПГ-хроника и др. — каждый встроенный промпт стиля открывается и редактируется!), лицо повествования, макрос <code>{{user}}</code> и любимую разметку кавычек и мыслей.</li>
+                            <li><strong>Управляемый «Анти-Слоп»:</strong> встроенный и свободно редактируемый фильтр выжигает штампы ИИ во всех режимах сразу — никакого вездесущего «запаха озона» и картонного пафоса.</li>
+                        </ul>
+
+                        <details class="inner-spoiler">
+                            <summary>
+                                <span>Краткий гид по всем 8 видам анкет V2 + импорт шаблона прямо из чара</span>
+                                <svg class="chevron-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                            </summary>
+                            <div class="inner-spoiler-body">
+                                <p><em>Формат и объём применяются строго при сборке полных V2-карточек и в разделе «Создать», не утяжеляя лёгкие Свайпы и Гачу:</em></p>
+                                <ul>
+                                    <li><strong>Полное досье (19 п.)</strong> — глубокая классическая анкета из 19 чётких разделов: от внешности, одежды и психологии до страхов, прошлого, манеры речи и отношения к вам.</li>
+                                    <li><strong>JED Гибрид (Chub)</strong> — популярный современный стандарт: сжатые ёмкие списки для базовых черт и внешности + живой литературный текст для биографии и химии с игроком.</li>
+                                    <li><strong>Живая проза</strong> — никаких сухих таблиц: связный рассказ в абзацах о том, как герой мыслит, говорит и ведёт себя в стрессе.</li>
+                                    <li><strong>XML-блоки</strong> — строгая разметка по тегам (<code>&lt;identity&gt;</code>, <code>&lt;appearance&gt;</code>, <code>&lt;psychology&gt;</code>, <code>&lt;speech_style&gt;</code>), которую обожают Claude, Gemini и DeepSeek.</li>
+                                    <li><strong>Экономный Ali:Chat</strong> — минимум токенов и максимум живого голоса: сжатая сводка черт + 3 ярких мини-диалога в интонации персонажа.</li>
+                                    <li><strong>Компания (2–4 чара)</strong> — специальный каркас для дуэтов и групп в одной карточке, чтобы ИИ не смешивал реплики разных людей.</li>
+                                    <li><strong>Мир-Песочница</strong> — карточка живой вселенной вместо одного спутника: законы мира, локации, фракции и встречные НПС.</li>
+                                    <li><strong>РПГ-Мастер</strong> — полноценная текстовая РПГ-кампания внутри карточки V2 с квестами и сводкой хода без игры за вашего персонажа.</li>
+                                    <li><strong>Редактирование, «+ Своя анкета» и «Шаблон из чара (ИИ)»:</strong> любой стандартный шаблон можно править кнопкой «Промпт анкеты», создать свой с нуля или нажать <strong>«Шаблон из чара (ИИ)»</strong> — выберите любого любимого бота из Таверны, и нейросеть снимет чистый каркас его анкеты (без чужого имени и сюжета) под ваших новых героев!</li>
+                                </ul>
+                            </div>
+                        </details>
+
+                        <h3 class="ch-subhead">Сюжетная анкета сессии</h3>
+                        <p>Вписывайте только то, что реально важно сегодня, отмечайте живые чипы жанров, тропов и стоп-листа в один тап, а пустые поля оставляйте на откуп фантазии ИИ. По умолчанию выбран нейтральный режим <strong>«Сюжет и естественность»</strong> без принудительной романтики, но в один клик включается слоубёрн, «от врагов к возлюбленным», режим <strong>«+ Комбинация»</strong> или полностью свой вариант.</p>
+                        
+                <figure class="poster-figure">
+                    <button type="button" class="poster-btn" data-zoom-src="assets/nmf/03_intake_full_spread.webp" data-zoom-cap="Полный разворот Сюжетной анкеты сессии с живыми чипами и стоп-листом">
+                        <img src="assets/nmf/03_intake_full_spread.webp" alt="Полный разворот Сюжетной анкеты сессии с живыми чипами и стоп-листом" loading="lazy">
+                    </button>
+                    <figcaption class="poster-caption">
+                        <span>Полный разворот Сюжетной анкеты сессии с живыми чипами и стоп-листом</span>
+                        <span class="zoom-hint"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg><span>Открыть крупно</span></span>
+                    </figcaption>
+                </figure>
+
+                        <div class="ch-footer"><a href="#guideTop" class="back-top-link"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg><span>К оглавлению</span></a></div>
+                    </div>
+                </details>
+
+                <!-- ГЛАВА 2 -->
+                <details class="chapter-drawer" id="ch-2">
+                    <summary>
+                        <span class="ch-head-left">
+                            <span class="ch-kicker">Глава 02 · Сердце визуала</span>
+                            <span class="ch-name">Встроенная Арт-мастерская и связка с расширением SillyImages</span>
+                        </span>
+                        <svg class="chevron-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                    </summary>
+                    <div class="ch-content">
+                        <p><strong>Откуда в расширении столько живых портретов, какое стороннее расширение за это отвечает и где всё настроить!</strong></p>
+                        <p>На главном экране Студии за весь визуал отвечает комната <strong>«Арт-мастерская»</strong>: вы настраиваете её один раз на старте, и на этих рельсах работают портреты в Свайпах, Гаче, Алтаре, Концепт-бюро и Редакторе.</p>
+                        
+                <figure class="poster-figure">
+                    <button type="button" class="poster-btn" data-zoom-src="assets/nmf/16_art_workshop_banner.webp" data-zoom-cap="Арт-мастерская: подключение SillyImages, пропорции кадра и до 14 фото-референсов">
+                        <img src="assets/nmf/16_art_workshop_banner.webp" alt="Арт-мастерская: подключение SillyImages, пропорции кадра и до 14 фото-референсов" loading="lazy">
+                    </button>
+                    <figcaption class="poster-caption">
+                        <span>Арт-мастерская: подключение SillyImages, пропорции кадра и до 14 фото-референсов</span>
+                        <span class="zoom-hint"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg><span>Открыть крупно</span></span>
+                    </figcaption>
+                </figure>
+
+                        <div class="guide-note">
+                            <strong>Важно — благодарность авторам движка генерации:</strong> все авто-портреты и концепт-арты рисуются через отдельное стороннее расширение <strong>SillyImages («Inline Image Generation», v3.0+)</strong> от замечательных авторов <strong>local &amp; astera</strong> (<a href="https://github.com/0xl0cal/sillyimages/" target="_blank" rel="noopener">github.com/0xl0cal/sillyimages</a>). Вы устанавливаете <code>SillyImages</code> в свою Таверну отдельно и подключаете там удобный провайдер (Gemini / Nano Banana, OpenRouter, OpenAI, NovelAI, Naistera, xAI, Electron Hub, A1111, Pollinations и др.), а наша Арт-мастерская бережно подхватывает его профили, стили и библиотеку референсов без копирования ключей.
+                        </div>
+
+                        <p><strong>А если генератора картинок нет?</strong> Иллюстрации абсолютно необязательны! Без <code>SillyImages</code> кузница прекрасно работает в текстовом режиме: ставит аккуратную обложку, сохраняет готовый арт-промпт про запас и в любой момент позволяет прикрепить своё фото с устройства.</p>
+
+                        <details class="inner-spoiler" open>
+                            <summary>
+                                <span>Все кнопочки и 3 шага внутри «Арт-мастерской»</span>
+                                <svg class="chevron-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                            </summary>
+                            <div class="inner-spoiler-body">
+                                <ul>
+                                    <li><strong>1. «Откуда создавать портреты»:</strong> тумблер <em>«Карточки сразу с готовым артом»</em> (рисовать сразу при поиске или вручную только фаворитам), защитный тумблер <em>«Арт-промпт без имён и брендов (для Gemini)»</em> (оставляет канонные имена в тексте, но в запрос художнику шлёт чистую внешность без имён актёров и франшиз), выбор активного профиля и пресета стиля из <code>SillyImages</code> + умное напоминание о несохранённой дискете и кнопка <em>«Обновить из SillyImages»</em>.</li>
+                                    <li><strong>2. «Пропорции и композиция кадра»:</strong> динамический список форматов под вашу модель (до 14 пропорций и наследование 2K-разрешения) и настройка центровки портрета на витрине при нулевом сжатии исходника.</li>
+                                    <li><strong>3. «Фото-референсы внешности» (до 14 фото) и доп. шторка:</strong> выбор до 14 референсов с превью прямо из каталога <code>SillyImages</code> (даже выключенных в чате!), а под нижней шторкой — выбор негативного пресета, своих стоп-тегов и обёртки стиля.</li>
+                                </ul>
+                            </div>
+                        </details>
+
+                        <div class="ch-footer"><a href="#guideTop" class="back-top-link"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg><span>К оглавлению</span></a></div>
+                    </div>
+                </details>
+
+                <!-- ГЛАВА 3 -->
+                <details class="chapter-drawer" id="ch-3">
+                    <summary>
+                        <span class="ch-head-left">
+                            <span class="ch-kicker">Глава 03 · Первый режим поиска</span>
+                            <span class="ch-name">Свайпы Мультивселенной: герои, целые миры и каждая кнопочка</span>
+                        </span>
+                        <svg class="chevron-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                    </summary>
+                    <div class="ch-content">
+                        <p><strong>При слове «Тиндер-механика» многие думают только про свидания — но в NexusMatch Forge Свайпы работают как быстрый радар по бесконечной мультивселенной без принудительной романтики!</strong></p>
+                        
+                <figure class="poster-figure">
+                    <button type="button" class="poster-btn" data-zoom-src="assets/nmf/07_swipes_hero_pair.webp" data-zoom-cap="Карточка кандидата в Свайпах: процент попадания, прямая реплика и завязка">
+                        <img src="assets/nmf/07_swipes_hero_pair.webp" alt="Карточка кандидата в Свайпах: процент попадания, прямая реплика и завязка" loading="lazy">
+                    </button>
+                    <figcaption class="poster-caption">
+                        <span>Карточка кандидата в Свайпах: процент попадания, прямая реплика и завязка</span>
+                        <span class="zoom-hint"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg><span>Открыть крупно</span></span>
+                    </figcaption>
+                </figure>
+                        <p>Здесь можно ловить как харизматичных персонажей под любую динамику (чистый сюжет, детектив, напарники поневоле, вражда, дружба или слоубёрн), так и <strong>целые авторские миры и РПГ-песочницы вообще без конкретного НПС</strong> — со своими фракциями, тайнами и законами вселенной.</p>
+                        
+                <figure class="poster-figure">
+                    <button type="button" class="poster-btn" data-zoom-src="assets/nmf/08_swipes_world_solo.webp" data-zoom-cap="Поиск целых живых миров и песочниц без привязки к одному НПС">
+                        <img src="assets/nmf/08_swipes_world_solo.webp" alt="Поиск целых живых миров и песочниц без привязки к одному НПС" loading="lazy">
+                    </button>
+                    <figcaption class="poster-caption">
+                        <span>Поиск целых живых миров и песочниц без привязки к одному НПС</span>
+                        <span class="zoom-hint"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg><span>Открыть крупно</span></span>
+                    </figcaption>
+                </figure>
+
+                        <details class="inner-spoiler" open>
+                            <summary>
+                                <span>Шторка «Параметры колоды», скрытое меню «•••» и обучение Стоп-листа</span>
+                                <svg class="chevron-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                            </summary>
+                            <div class="inner-spoiler-body">
+                                <ul>
+                                    <li><strong>Верхние кнопки:</strong> быстрый вызов <em>«Анкеты»</em> прямо поверх ленты, вход в архив <em>«Мимо»</em> со счётчиком и кнопка <em>«Случайный подбор»</em>, если хочется сюрприза вообще с пустой анкетой.</li>
+                                    <li><strong>Параметры колоды:</strong> разовый акцент на ближайший подбор, размер пачки (<strong>по 1, 3 или 5 анкет сразу</strong>), бережно выключенный по умолчанию тумблер <em>«Автозапуск новой пачки»</em> и тумблер <em>«Разрешить одинаковые имена»</em> для поиска разных сюжетных вариаций одного любимого героя.</li>
+                                    <li><strong>Скрытое меню «•••» на портрете:</strong> сделать/переснять арт (или остановить рендер кнопкой «Стоп»), загрузить своё фото, кадрировать ракурс без обрезки файла, подправить текст превью или сразу отправить кандидата <em>«Раскрыть в Блице»</em> и <em>«В Концепт-арт»</em>.</li>
+                                    <li><strong>Жесты и три кнопки внизу:</strong> свайп влево (<em>«Мимо»</em>) открывает умную плашку — можно нажать <em>«Вернуть»</em> или тапнуть по анти-тегу героя, чтобы мгновенно занести его в Стоп-лист; центральная кнопка <em>«Собрать»</em> сразу куёт бота V2; свайп вправо (<em>«В Мэтчи»</em>) откладывает фаворита в коллекцию без траты токенов на полную сборку.</li>
+                                </ul>
+                            </div>
+                        </details>
+
+                        
+                <figure class="poster-figure">
+                    <button type="button" class="poster-btn" data-zoom-src="assets/nmf/09_matches_greek_banner.webp" data-zoom-cap="Золотой фонд пойманных героев и миров на витрине Мэтчей">
+                        <img src="assets/nmf/09_matches_greek_banner.webp" alt="Золотой фонд пойманных героев и миров на витрине Мэтчей" loading="lazy">
+                    </button>
+                    <figcaption class="poster-caption">
+                        <span>Золотой фонд пойманных героев и миров на витрине Мэтчей</span>
+                        <span class="zoom-hint"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg><span>Открыть крупно</span></span>
+                    </figcaption>
+                </figure>
+                        <div class="ch-footer"><a href="#guideTop" class="back-top-link"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg><span>К оглавлению</span></a></div>
+                    </div>
+                </details>
+
+                <!-- ГЛАВА 4 -->
+                <details class="chapter-drawer" id="ch-4">
+                    <summary>
+                        <span class="ch-head-left">
+                            <span class="ch-kicker">Глава 04 · Второй режим поиска</span>
+                            <span class="ch-name">Гача-режим и Алтарь Слияния: свой баннер и редкие типажи</span>
+                        </span>
+                        <svg class="chevron-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                    </summary>
+                    <div class="ch-content">
+                        <p><strong>Создай свою Гачу и призывай по-настоящему необычных персонажей!</strong></p>
+                        <p>Второй режим поиска — авторский генератор азарта и редких концептов, где правила баннера, удачи и мира задаёте только вы.</p>
+                        
+                <figure class="poster-figure">
+                    <button type="button" class="poster-btn" data-zoom-src="assets/nmf/04_gacha_hero_banner.webp" data-zoom-cap="Гача-режим: авторский баннер призыва по формуле тегов">
+                        <img src="assets/nmf/04_gacha_hero_banner.webp" alt="Гача-режим: авторский баннер призыва по формуле тегов" loading="lazy">
+                    </button>
+                    <figcaption class="poster-caption">
+                        <span>Гача-режим: авторский баннер призыва по формуле тегов</span>
+                        <span class="zoom-hint"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg><span>Открыть крупно</span></span>
+                    </figcaption>
+                </figure>
+
+                        <h3 class="ch-subhead">Шторка «Анкета и правила Гачи» и «Молитва Тегов»</h3>
+                        <ul>
+                            <li><strong>Вкладка «Анкета призыва» (независима от Свайпов):</strong> кого призываем (героя, мир/РПГ или артефакт), сеттинг, полы, рейтинг, динамика и запреты баннера. А кнопка <em>«Очистить (полный рандом)»</em> включает режим чистого сюрприза исключительно по вашим тегам!</li>
+                            <li><strong>Вкладка «Правила и таймер»:</strong> выбор <em>Режима удачи</em> (в Честном режиме 10-я молитва гарантирует 4 или 5 звезд на золотом делении шкалы!), повтор имён для вариаций одного канона, включаемый или отключаемый таймер бесплатных Молитв и опциональный риск жертвы.</li>
+                            <li><strong>Молитва ×1 и ×3:</strong> соберите формулу из 3–10 тегов через плюс с умными живыми чипами-подсказками, запустите призыв с кометой редкости и раскройте карту нажатием на рубашку.</li>
+                        </ul>
+                        
+                <figure class="poster-figure">
+                    <button type="button" class="poster-btn" data-zoom-src="assets/nmf/06_gacha_wish_closeup.webp" data-zoom-cap="Формула Молитвы тегов и живые подсказки кузницы">
+                        <img src="assets/nmf/06_gacha_wish_closeup.webp" alt="Формула Молитвы тегов и живые подсказки кузницы" loading="lazy">
+                    </button>
+                    <figcaption class="poster-caption">
+                        <span>Формула Молитвы тегов и живые подсказки кузницы</span>
+                        <span class="zoom-hint"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg><span>Открыть крупно</span></span>
+                    </figcaption>
+                </figure>
+
+                        <h3 class="ch-subhead">Честные 1–5 звезд и Алтарь Слияния</h3>
+                        <p>Ваши теги соблюдаются всегда, а редкость меняет сам <strong>жизненный масштаб героя</strong>: от колоритных наёмников шлюза и механиков низов (1–2 звезды) до капитанов (3–4 звезды) и верховных владык галактик (5 звезд). На <strong>Алтаре Слияния</strong> 2–3 героя сплавляются в уникального наследника (с наследованием референсов внешности!), а лишние дубли разбираются за <strong>+1..+5 бонусных Молитв</strong>. При сборке V2 звёздность остаётся только на витрине и не засоряет текст карточки.</p>
+                        
+                <figure class="poster-figure">
+                    <button type="button" class="poster-btn" data-zoom-src="assets/nmf/05_gacha_collection_spread.webp" data-zoom-cap="Коллекция редкостей от 1 до 5 звезд и вход на Алтарь Слияния">
+                        <img src="assets/nmf/05_gacha_collection_spread.webp" alt="Коллекция редкостей от 1 до 5 звезд и вход на Алтарь Слияния" loading="lazy">
+                    </button>
+                    <figcaption class="poster-caption">
+                        <span>Коллекция редкостей от 1 до 5 звезд и вход на Алтарь Слияния</span>
+                        <span class="zoom-hint"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg><span>Открыть крупно</span></span>
+                    </figcaption>
+                </figure>
+
+                        <div class="ch-footer"><a href="#guideTop" class="back-top-link"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg><span>К оглавлению</span></a></div>
+                    </div>
+                </details>
+
+                <!-- ГЛАВА 5 -->
+                <details class="chapter-drawer" id="ch-5">
+                    <summary>
+                        <span class="ch-head-left">
+                            <span class="ch-kicker">Глава 05 · Третий режим</span>
+                            <span class="ch-name">«Герой по фото» (Vision-мастерская)</span>
+                        </span>
+                        <svg class="chevron-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                    </summary>
+                    <div class="ch-content">
+                        <p><strong>Нашли крутой арт персонажа в сети? Нарисовали сами? Или в Таверне вообще не подключён генератор картинок? Не беда — для этого есть третий режим: «Герой по фото»!</strong></p>
+                        
+                <figure class="poster-figure">
+                    <button type="button" class="poster-btn" data-zoom-src="assets/nmf/14_photo_hero_cowboy_banner.webp" data-zoom-cap="Герой по фото: от любого готового арта и пары штрихов — до полной карточки V2 без сжатия исходника">
+                        <img src="assets/nmf/14_photo_hero_cowboy_banner.webp" alt="Герой по фото: от любого готового арта и пары штрихов — до полной карточки V2 без сжатия исходника" loading="lazy">
+                    </button>
+                    <figcaption class="poster-caption">
+                        <span>Герой по фото: от любого готового арта и пары штрихов — до полной карточки V2 без сжатия исходника</span>
+                        <span class="zoom-hint"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg><span>Открыть крупно</span></span>
+                    </figcaption>
+                </figure>
+
+                        <div class="guide-note">
+                            <strong>Примечание:</strong> для работы этого режима ваша подключённая текстовая ИИ-модель должна поддерживать отправку фото (Vision — например, модели Gemini, Claude, GPT-4o и др.).
+                        </div>
+
+                        <ul>
+                            <li><strong>Любой визуальный стиль с нулевым сжатием:</strong> загрузите любую сохранённую картинку (или подтяните кадр кнопкой <em>«Взять фото из Концепт-бюро»</em>) — она без малейшей потери качества станет портретом готового бота. Кнопкой <em>«Очистить стол»</em> место освобождается под нового героя, а прежние анкеты остаются в Коллекции.</li>
+                            <li><strong>Пару штрихов или полная свобода ИИ:</strong> впишите короткую разговорную завязку своими словами или оставьте поле пустым, чтобы модель сама считала характер и эпоху с иллюстрации.</li>
+                            <li><strong>Шторка «Шаблон анкеты, имя и доп. настройки»:</strong> выбор любого из 8 шаблонов V2, необязательное имя, доп. заметки и тумблер <em>«Учитывать общую Сюжетную анкету сессии»</em>.</li>
+                            <li><strong>Три пути на карточке «ГОТОВО»:</strong> шагните с новым героем <strong>«В Блиц»</strong>, <strong>«В Концепт»</strong> или сразу откройте его кнопкой <strong>«В Редактор V2»</strong> уже с полным описанием и первым сообщением! <em>(Подробный разбор самого Редактора V2 ждёт вас дальше в отдельной главе.)</em></li>
+                        </ul>
+
+                        <div class="ch-footer"><a href="#guideTop" class="back-top-link"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg><span>К оглавлению</span></a></div>
+                    </div>
+                </details>
+
+                <!-- ГЛАВА 6 -->
+                <details class="chapter-drawer" id="ch-6">
+                    <summary>
+                        <span class="ch-head-left">
+                            <span class="ch-kicker">Глава 06 · Визуальный лор и детали</span>
+                            <span class="ch-name">Концепт-арт Бюро: от кандидата — к вещам, привычкам и карточке V2</span>
+                        </span>
+                        <svg class="chevron-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                    </summary>
+                    <div class="ch-content">
+                        <p><strong>Концепт-арт Бюро — это не просто рисовалка, а полноценный авторский этап создания глубокой карточки героя из Свайпов, Гачи или По фото!</strong></p>
+                        
+                <figure class="poster-figure">
+                    <button type="button" class="poster-btn" data-zoom-src="assets/nmf/10_concept_bureau_editor.webp" data-zoom-cap="Этап 1 — Редактор Бюро: опорный портрет, разворот на 20 деталей, сумка, рацион и общий верстак">
+                        <img src="assets/nmf/10_concept_bureau_editor.webp" alt="Этап 1 — Редактор Бюро: опорный портрет, разворот на 20 деталей, сумка, рацион и общий верстак" loading="lazy">
+                    </button>
+                    <figcaption class="poster-caption">
+                        <span>Этап 1 — Редактор Бюро: опорный портрет, разворот на 20 деталей, сумка, рацион и общий верстак</span>
+                        <span class="zoom-hint"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg><span>Открыть крупно</span></span>
+                    </figcaption>
+                </figure>
+                        <ul>
+                            <li><strong>Часть 1 — Редактор Бюро:</strong> выберите героя из Коллекции (Бюро само подхватит его опорный портрет для сохранения лица и анкету) и создавайте либо большой <strong>«Единый лист»</strong> (гардероб, эмоции, палитра, 20 мелочей), либо <strong>«Серию кадров»</strong> (содержимое сумки, ночной перекус, рабочее место) с кнопкой досъёмки <em>«+ Дополнить концепт-арты»</em>.</li>
+                            <li><strong>Часть 2 — Итог внутри Анкеты персонажа:</strong> все листы, кадры и рассказы к ним автоматически вшиваются прямо внутрь карточки героя в Коллекции — перед вами готовое иллюстрированное досье с выходом <em>«В Блиц»</em> и <em>«СОБРАТЬ V2»</em>.</li>
+                        </ul>
+                        
+                <figure class="poster-figure">
+                    <button type="button" class="poster-btn" data-zoom-src="assets/nmf/11_concept_card_result.webp" data-zoom-cap="Этап 2 — Итог: все концепт-арты и истории вшиты прямо в анкету персонажа">
+                        <img src="assets/nmf/11_concept_card_result.webp" alt="Этап 2 — Итог: все концепт-арты и истории вшиты прямо в анкету персонажа" loading="lazy">
+                    </button>
+                    <figcaption class="poster-caption">
+                        <span>Этап 2 — Итог: все концепт-арты и истории вшиты прямо в анкету персонажа</span>
+                        <span class="zoom-hint"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg><span>Открыть крупно</span></span>
+                    </figcaption>
+                </figure>
+                        <div class="guide-note">
+                            <strong>Как описания улетают в ИИ после Концепт-арта (экономия токенов!):</strong> при переходе в Блиц или сборке карточки V2 в текстовую нейросеть <strong>НЕ летят тяжёлые фото, base64-картинки или сырые промпты художника</strong>! Туда передаются только чистые текстовые заметки под листом и кадрами серии (любую подпись можно поправить карандашом), и ИИ бережно вплетает каждую бытовую деталь в разделы вашей карточки V2, не вставляя их сухим куском в конец анкеты.
+                        </div>
+
+                        <div class="ch-footer"><a href="#guideTop" class="back-top-link"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg><span>К оглавлению</span></a></div>
+                    </div>
+                </details>
+
+                <!-- ГЛАВА 7 -->
+                <details class="chapter-drawer" id="ch-7">
+                    <summary>
+                        <span class="ch-head-left">
+                            <span class="ch-kicker">Глава 07 · Личная картотека сессии</span>
+                            <span class="ch-name">Единая «Коллекция» и Хранилище: куда попадают все герои и карты</span>
+                        </span>
+                        <svg class="chevron-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                    </summary>
+                    <div class="ch-content">
+                        <p><strong>Ни один пойманный образ не потеряется при очистке рабочих столов — всё разложено по 6 аккуратным полкам нижней вкладки «Коллекция»!</strong></p>
+                        
+                <figure class="poster-figure">
+                    <button type="button" class="poster-btn" data-zoom-src="assets/nmf/15_collection_vault_overview.webp" data-zoom-cap="Обзор полок Коллекции: Мэтчи, Концепт-альбомы с пометками источника и Герои по фото">
+                        <img src="assets/nmf/15_collection_vault_overview.webp" alt="Обзор полок Коллекции: Мэтчи, Концепт-альбомы с пометками источника и Герои по фото" loading="lazy">
+                    </button>
+                    <figcaption class="poster-caption">
+                        <span>Обзор полок Коллекции: Мэтчи, Концепт-альбомы с пометками источника и Герои по фото</span>
+                        <span class="zoom-hint"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg><span>Открыть крупно</span></span>
+                    </figcaption>
+                </figure>
+                        <ul>
+                            <li><strong>1. «Мэтчи»</strong> — все лайкнутые герои и миры из Свайпов с фильтром «С артом», сортировкой, правкой превью, выходом в Блиц и кнопкой «СОБРАТЬ».</li>
+                            <li><strong>2. «Гача»</strong> — все выбитые карты от 1 до 5 звезд и наследники синтеза с фильтрами по редкости, входом на Алтарь Слияния и разбором дублей на молитвы (+1..+5).</li>
+                            <li><strong>3. «Концепт Арты»</strong> — сохранённые концепт-альбомы с наглядными плашками состава (<em>«Лист + 3 кадр.»</em>, <em>«Серия (6)»</em>) и родословной героя (<em>«Мэтч»</em>, <em>«Гача 5 зв.»</em>, <em>«По фото»</em>).</li>
+                            <li><strong>4. «Герой по Фото»</strong> — все персонажи из Vision-мастерской с прямым переходом в Редактор и Блиц.</li>
+                            <li><strong>5. «Мимо»</strong> — страховочный архив отклонённых карт Свайпов, откуда любого кандидата можно вернуть обратно в игру.</li>
+                            <li><strong>6. «Хранилище»</strong> — личный сейф ваших уже полностью собранных V2-карточек внутри расширения для хранения разных редакций и возврата в Редактор или Таверну.</li>
+                        </ul>
+
+                        <div class="ch-footer"><a href="#guideTop" class="back-top-link"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg><span>К оглавлению</span></a></div>
+                    </div>
+                </details>
+
+                <!-- ГЛАВА 8 -->
+                <details class="chapter-drawer" id="ch-8">
+                    <summary>
+                        <span class="ch-head-left">
+                            <span class="ch-kicker">Глава 08 · Интерактивное интервью</span>
+                            <span class="ch-name">Блиц-опрос: глубокая психология и тайны героя за пару минут</span>
+                        </span>
+                        <svg class="chevron-ico" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="6 9 12 15 18 9"/></svg>
+                    </summary>
+                    <div class="ch-content">
+                        <p><strong>Когда хочется раскрыть внутренние противоречия, секреты и сцену встречи буквально в несколько тапов — без написания простыней текста!</strong></p>
+                        
+                <figure class="poster-figure">
+                    <button type="button" class="poster-btn" data-zoom-src="assets/nmf/12_blitz_mireille_banner.webp" data-zoom-cap="Блиц-опрос на примере Мирей Сорель: выбор основы, варианты с галочками и свои ответы">
+                        <img src="assets/nmf/12_blitz_mireille_banner.webp" alt="Блиц-опрос на примере Мирей Сорель: выбор основы, варианты с галочками и свои ответы" loading="lazy">
+                    </button>
+                    <figcaption class="poster-caption">
+                        <span>Блиц-опрос на примере Мирей Сорель: выбор основы, варианты с галочками и свои ответы</span>
+                        <span class="zoom-hint"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg><span>Открыть крупно</span></span>
+                    </figcaption>
+                </figure>
+                        <ul>
+                            <li><strong>Переключатель контекста наверху:</strong> опирайтесь на <strong>«Сюжетную анкету»</strong>, <strong>«Анкету Гачи»</strong> или включите чистый режим <strong>«Без анкет»</strong>, чтобы старые настройки не мешали новой идее.</li>
+                            <li><strong>С нуля ИЛИ по любому герою из Коллекции:</strong> выберите любого кандидата, и ИИ будет спрашивать прицельно про него по имени, не повторяя уже решённые в анкете и концепт-артах детали.</li>
+                            <li><strong>Даже если нет идей — напишите «Придумай сам»:</strong> нейросеть сама сгенерирует от <strong>5 до 20 острых вопросов</strong> с готовыми вариантами ответов.</li>
+                            <li><strong>Галочки + свой текст + замена вопроса:</strong> отмечайте один или несколько готовых вариантов, вписывайте свою живую ремарку в строку под вопросом, пропускайте лишнее кнопкой <em>«Скип»</em> или меняйте отдельный вопрос кнопкой <em>«Другой»</em>.</li>
+                        </ul>
+
+                        <div class="ch-footer"><a href="#guideTop" class="back-top-link"><svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg><span>К оглавлению</span></a></div>
+                    </div>
+                </details>
+
+            </div>
+        </main>
+
+        <footer class="site-footer">
+            <span>Gerodot535 · Бархатная Мастерская · Путеводитель по NexusMatch Forge</span>
+        </footer>
+    </div>
+
+    <!-- ПОЛНОЭКРАННЫЙ ПРОСМОТР ПОСТЕРОВ -->
+    <div class="nmf-lightbox" id="nmfLightbox" hidden role="dialog" aria-modal="true" aria-label="Просмотр иллюстрации">
+        <div class="nmf-lightbox-bar">
+            <span id="nmfLightboxCap"></span>
+            <button type="button" class="nmf-lightbox-close" id="nmfLightboxClose">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                    <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+                <span>Закрыть</span>
+            </button>
+        </div>
+        <img id="nmfLightboxImg" src="" alt="">
+    </div>
+
+    <script src="nmf-guide.js"></script>
+</body>
+</html>
