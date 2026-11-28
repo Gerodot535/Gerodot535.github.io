@@ -440,3 +440,68 @@ details[open] > summary .chevron-ico {
         padding: 14px;
     }
 }
+
+.guide-card-link {
+    text-decoration: none;
+    color: inherit;
+}
+.reader-screen[hidden],
+#guideHubView[hidden] {
+    display: none !important;
+}
+.reader-topbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin-bottom: 14px;
+}
+.reader-step-badge {
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--accent-gold);
+}
+.reader-card {
+    overflow: hidden;
+}
+.reader-head {
+    padding: 18px 20px 16px;
+    background: var(--bg-elevated);
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+}
+.reader-title {
+    margin: 0;
+    font-family: var(--font-serif);
+    font-size: clamp(20px, 4.2vw, 27px);
+    font-weight: 400;
+    line-height: 1.25;
+    color: var(--text-main);
+}
+.reader-bottom-nav {
+    margin-top: 18px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+.reader-nav-btn {
+    min-height: 40px;
+    padding: 8px 14px;
+    font-size: 12.5px;
+}
+button.zoom-hint {
+    background: rgba(214, 181, 118, 0.1);
+    border: 1px solid var(--line-subtle);
+    border-radius: var(--radius-sm);
+    padding: 4px 9px;
+    cursor: pointer;
+    font-family: inherit;
+}
+button.zoom-hint:hover {
+    border-color: var(--accent-gold);
+    background: var(--accent-gold-soft);
+}
