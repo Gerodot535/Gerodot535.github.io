@@ -3,13 +3,16 @@ const CHAPTERS = [
         id: 'about',
         num: '01',
         title: 'Об авторе',
-        shortDesc: 'Визитка создателя, подход к мирам и философия мастерской',
-        status: 'Пусто',
+        shortDesc: 'Визитка создателя, подход к мирам и связь в Telegram',
+        status: 'Открыто',
+        filled: true,
         art: 'assets/art/sanctuary-study.jpg',
         artAlt: 'Ночной кабинет автора с арочным окном, книгами и черным котом',
         ratioClass: 'ratio-16-9',
-        placeholderTitle: 'Страница автора пока пуста',
-        placeholderText: 'Здесь разместится рассказ о тебе, твоих вкусах в ролевых мирах, любимой эстетике и ссылки на GitHub Gerodot535.',
+        placeholderTitle: 'Привет! Я Геродот (Gerodot535)',
+        placeholderText: 'Я ролевик и энтузиаст SillyTavern, который играет и творит прямо со смартфона на Android (Termux) и верит, что в хороших историях возможны любые жанры, характеры и миры без навязанных шаблонов. Работаю над личным РП-пресетом, а недавно выпустил своё первое публичное расширение — NexusMatch Forge [Public Beta v1]. Стараюсь делать так, чтобы сложная магия под капотом ощущалась простой, тихой и уютной снаружи — и всегда рад живому общению и тёплому фидбеку по открытой бете.',
+        tgHref: 'https://t.me/AIdegenerate1',
+        githubHref: 'https://github.com/Gerodot535',
     },
     {
         id: 'preset',
@@ -28,12 +31,12 @@ const CHAPTERS = [
         num: '03',
         title: 'Регексы',
         shortDesc: 'Визуальное оформление карточек, мыслей и режиссерских кадров',
-        status: 'Пусто',
+        status: 'К пресету',
         art: 'assets/art/regex-themes-tree.jpg',
         artAlt: 'Ночное дерево со светящимися призмами и фонариками над водой',
         ratioClass: 'ratio-3-2',
-        placeholderTitle: 'Раздел регексов пока пуст',
-        placeholderText: 'Заготовлено место под твои наборы регулярных выражений с живым предпросмотром карточек прямо на странице.',
+        placeholderTitle: 'Оформление для авторского пресета',
+        placeholderText: 'Сейчас регулярные выражения идут в связке с моим личным пресетом. Позже здесь появится наглядный предпросмотр карточек.',
     },
     {
         id: 'themes',
@@ -51,14 +54,16 @@ const CHAPTERS = [
         id: 'extensions',
         num: '05',
         title: 'Расширения',
-        shortDesc: 'Авторские инструменты для карточек, лорбуков и блоков промпта',
-        status: 'Превью гида',
+        shortDesc: 'Первое публичное расширение для создания персонажей, миров и сценариев',
+        status: 'Public Beta v1',
+        filled: true,
         art: 'assets/art/forge-astrolabe.jpg',
         artAlt: 'Латунная астролябия, резной ключ и теплый фонарь среди ночных фиалок',
         ratioClass: 'ratio-1-1',
-        placeholderTitle: 'NexusMatch Forge — интерактивный путеводитель (превью)',
-        placeholderText: 'Подробный иллюстрированный разбор режимов, кнопочек и возможностей студии создания персонажей и миров.',
+        placeholderTitle: 'NexusMatch Forge [Public Beta v1] — студия персонажей, миров и сценариев',
+        placeholderText: 'Моё первое публичное расширение для SillyTavern: иллюстрированный разбор всех режимов, кнопочек и возможностей кузницы со ссылкой на установку.',
         guideHref: 'nexus-match-forge.html',
+        repoHref: 'https://github.com/Gerodot535/st-nexus-match-forge',
     },
     {
         id: 'misc',
@@ -73,6 +78,9 @@ const CHAPTERS = [
         placeholderText: 'Свободная полка под любые будущие находки, шпаргалки и авторские материалы.',
     },
 ];
+
+const TG_ICON = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21.5 3.5 2.5 11l7 2.8 2.8 6.7 3.7-4.3 4.2 3.3 1.3-16Z"/><path d="M9.5 13.8 21.5 3.5"/></svg>';
+const GH_ICON = '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>';
 
 document.addEventListener('DOMContentLoaded', () => {
     const gate = document.getElementById('welcomeGate');
@@ -113,6 +121,19 @@ document.addEventListener('DOMContentLoaded', () => {
     });
 
     function renderChapter(chapter) {
+        let actionsHtml = '';
+        if (chapter.tgHref || chapter.githubHref) {
+            actionsHtml = `<div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:10px">
+                ${chapter.tgHref ? `<a href="${chapter.tgHref}" target="_blank" rel="noopener" class="enter-btn" style="text-decoration:none;width:auto;min-height:40px;padding:8px 18px;font-size:12.5px">${TG_ICON}<span>Telegram-канал</span></a>` : ''}
+                ${chapter.githubHref ? `<a href="${chapter.githubHref}" target="_blank" rel="noopener" class="ghost-btn" style="text-decoration:none;min-height:40px;padding:8px 16px;font-size:12.5px">${GH_ICON}<span>GitHub Gerodot535</span></a>` : ''}
+            </div>`;
+        } else if (chapter.guideHref) {
+            actionsHtml = `<div style="margin-top:16px;display:flex;flex-wrap:wrap;gap:10px">
+                <a href="${chapter.guideHref}" class="enter-btn" style="text-decoration:none;width:auto;min-height:40px;padding:8px 18px;font-size:12.5px"><span>Открыть путеводитель</span></a>
+                ${chapter.repoHref ? `<a href="${chapter.repoHref}" target="_blank" rel="noopener" class="ghost-btn" style="text-decoration:none;min-height:40px;padding:8px 16px;font-size:12.5px">${GH_ICON}<span>GitHub (Public Beta v1)</span></a>` : ''}
+            </div>`;
+        }
+
         chapterViewer.innerHTML = `
             <div class="chapter-layout">
                 <div class="chapter-art ${chapter.ratioClass}">
@@ -121,10 +142,10 @@ document.addEventListener('DOMContentLoaded', () => {
                 <div class="chapter-body">
                     <span class="chapter-kicker">Раздел ${chapter.num} · ${chapter.status}</span>
                     <h3 class="chapter-title">${chapter.title}</h3>
-                    <div class="chapter-placeholder">
+                    <div class="chapter-placeholder${chapter.filled ? ' is-filled' : ''}">
                         <strong>${chapter.placeholderTitle}</strong>
                         <span>${chapter.placeholderText}</span>
-                        ${chapter.guideHref ? `<div style="margin-top:14px"><a href="${chapter.guideHref}" class="enter-btn" style="text-decoration:none;width:auto;min-height:40px;padding:8px 18px;font-size:12.5px">Открыть путеводитель NexusMatch Forge</a></div>` : ''}
+                        ${actionsHtml}
                     </div>
                 </div>
             </div>
