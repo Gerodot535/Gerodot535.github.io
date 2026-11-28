@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Gerodot535 — Бархатная Мастерская</title>
-    <link rel="stylesheet" href="styles.css?v=1795875819">
+    <link rel="stylesheet" href="styles.css?v=1795887312">
 </head>
 <body class="gate-locked">
 
@@ -79,7 +79,7 @@
                     <span class="eyebrow">Личный каталог · GitHub Pages</span>
                     <h2 class="hero-heading">Тихая полночь для живых историй</h2>
                     <p class="hero-lead">
-                        Здесь собрано оглавление мастерской Gerodot535: визитка автора, место под свежий личный пресет и интерактивный путеводитель по моему первому публичному расширению NexusMatch Forge.
+                        Здесь собрано оглавление мастерской Gerodot535: визитка автора, свежий релиз РП-пресета CANDY CRUSH! REBUILD с наборами регулярных выражений и интерактивный путеводитель по расширению NexusMatch Forge.
                     </p>
                 </div>
             </section>
@@ -87,7 +87,7 @@
             <section aria-labelledby="tocHeading">
                 <div class="section-header">
                     <h2 class="section-title" id="tocHeading">Оглавление мастерской</h2>
-                    <span class="section-meta">6 разделов · Каркас</span>
+                    <span class="section-meta">6 разделов · Каталог</span>
                 </div>
                 <div class="toc-grid" id="tocGrid"></div>
             </section>
@@ -100,6 +100,39 @@
         </footer>
     </div>
 
-    <script src="app.js?v=1795875819"></script>
+    <!-- ПРОСМОТРЩИК ПРИМЕРОВ РЕГЕКСОВ -->
+    <div class="rx-lightbox" id="rxLightbox" hidden role="dialog" aria-modal="true" aria-label="Предпросмотр оформления регексов">
+        <div class="rx-lightbox-backdrop" id="rxLightboxBackdrop"></div>
+        <div class="rx-lightbox-dialog">
+            <div class="rx-lightbox-bar">
+                <div class="rx-lightbox-meta">
+                    <span class="rx-lightbox-pack" id="rxLightboxPack"></span>
+                    <span class="rx-lightbox-caption" id="rxLightboxCaption"></span>
+                </div>
+                <button type="button" class="ghost-btn rx-lightbox-close" id="rxLightboxClose" aria-label="Закрыть предпросмотр">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
+                    </svg>
+                    <span>Закрыть</span>
+                </button>
+            </div>
+            <div class="rx-lightbox-stage" id="rxLightboxStage">
+                <button type="button" class="rx-nav-btn rx-nav-prev" id="rxLightboxPrev" aria-label="Предыдущий пример">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="m15 18-6-6 6-6"/>
+                    </svg>
+                </button>
+                <img class="rx-lightbox-img" id="rxLightboxImg" src="" alt="">
+                <button type="button" class="rx-nav-btn rx-nav-next" id="rxLightboxNext" aria-label="Следующий пример">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                        <path d="m9 18 6-6-6-6"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="rx-lightbox-counter" id="rxLightboxCounter"></div>
+        </div>
+    </div>
+
+    <script src="app.js?v=1795887312"></script>
 </body>
 </html>
