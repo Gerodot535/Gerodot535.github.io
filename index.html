@@ -3,30 +3,38 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Gerodot535 — Бархатная Мастерская</title>
-    <link rel="stylesheet" href="styles.css?v=1795889722">
+    <title>Gerodot535 — Velvet Sanctuary</title>
+    <link rel="stylesheet" href="styles.css?v=1795898786">
 </head>
 <body class="gate-locked">
 
     <!-- ПРИВЕТСТВЕННЫЙ ЭКРАН С КНОПКОЙ ВХОДА -->
-    <section class="welcome-gate" id="welcomeGate" aria-label="Вход в мастерскую">
+    <section class="welcome-gate" id="welcomeGate" aria-label="Sanctuary Entrance">
         <div class="gate-backdrop">
             <picture>
                 <source media="(max-width: 768px)" srcset="assets/art/welcome-mobile.jpg">
-                <img src="assets/art/welcome-wide.jpg" alt="Ночной вход в бархатную мастерскую под полумесяцем">
+                <img src="assets/art/welcome-wide.jpg" alt="Velvet Sanctuary moonlit entrance">
             </picture>
         </div>
         <div class="gate-vignette"></div>
 
         <div class="gate-card">
-            <div class="gate-kicker">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
-                    <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"/>
-                </svg>
-                <span>Gerodot535 · GitHub Sanctuary</span>
+            <div class="gate-top-row">
+                <div class="gate-kicker">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                        <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79Z"/>
+                    </svg>
+                    <span>Gerodot535 · GitHub Sanctuary</span>
+                </div>
+                <button type="button" class="gate-lang-btn" id="gateLangBtn" title="Switch language / Переключить язык">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                        <circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8"/><path d="M12 3a14.5 14.5 0 0 0 0 18 14.5 14.5 0 0 0 0-18Z"/>
+                    </svg>
+                    <span id="gateLangLabel">EN</span>
+                </button>
             </div>
-            <h1 class="gate-title">Бархатная Мастерская</h1>
-            <p class="gate-subtitle">Личный уголок ролевых миров, авторского пресета и инструментов для SillyTavern</p>
+            <h1 class="gate-title" id="gateTitle">Бархатная Мастерская</h1>
+            <p class="gate-subtitle" id="gateSubtitle">Личный уголок ролевых миров, авторского пресета и инструментов для SillyTavern</p>
             <button type="button" class="enter-btn" id="enterSiteBtn">
                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
                     <circle cx="8" cy="15" r="4"/>
@@ -34,7 +42,7 @@
                     <path d="m18 5 2 2"/>
                     <path d="m15 8 2 2"/>
                 </svg>
-                <span>Войти в мастерскую</span>
+                <span id="enterSiteText">Войти в мастерскую</span>
             </button>
         </div>
     </section>
@@ -52,33 +60,39 @@
                     <span>GERODOT535</span>
                 </a>
                 <div class="topbar-actions">
+                    <button type="button" class="ghost-btn" id="langToggleBtn" title="Switch language / Переключить язык">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                            <circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8"/><path d="M12 3a14.5 14.5 0 0 0 0 18 14.5 14.5 0 0 0 0-18Z"/>
+                        </svg>
+                        <span id="langToggleLabel">EN</span>
+                    </button>
                     <button type="button" class="ghost-btn" id="reopenGateBtn" title="Вернуться на приветственный экран">
                         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
                             <path d="M4 21V9a8 8 0 0 1 16 0v12"/>
                             <path d="M9 21v-6a3 3 0 0 1 6 0v6"/>
                         </svg>
-                        <span>У врат</span>
+                        <span id="reopenGateText">У врат</span>
                     </button>
                     <button type="button" class="ghost-btn" id="themeToggleBtn" title="Переключить ночную и бумажную палитру">
                         <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
                             <circle cx="12" cy="12" r="4"/>
                             <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
                         </svg>
-                        <span>Свет / Тьма</span>
+                        <span id="themeToggleText">Свет / Тьма</span>
                     </button>
                 </div>
             </div>
         </header>
 
         <main class="container" id="top">
-            <section class="hero-banner" aria-label="Приветствие мастерской">
+            <section class="hero-banner" aria-label="Sanctuary Welcome">
                 <div class="hero-art-wrap">
-                    <img src="assets/art/sanctuary-study.jpg" alt="Уютный ночной кабинет у окна с котом и книгами">
+                    <img src="assets/art/sanctuary-study.jpg" alt="Cozy midnight study with arched window, books, and black cat">
                 </div>
                 <div class="hero-copy">
-                    <span class="eyebrow">Личный каталог · GitHub Pages</span>
-                    <h2 class="hero-heading">Тихая полночь для живых историй</h2>
-                    <p class="hero-lead">
+                    <span class="eyebrow" id="heroEyebrow">Личный каталог · GitHub Pages</span>
+                    <h2 class="hero-heading" id="heroHeading">Тихая полночь для живых историй</h2>
+                    <p class="hero-lead" id="heroLead">
                         Здесь собрано оглавление мастерской Gerodot535: визитка автора, свежий релиз РП-пресета CANDY CRUSH! REBUILD с наборами регулярных выражений и интерактивный путеводитель по расширению NexusMatch Forge.
                     </p>
                 </div>
@@ -87,7 +101,7 @@
             <section aria-labelledby="tocHeading">
                 <div class="section-header">
                     <h2 class="section-title" id="tocHeading">Оглавление мастерской</h2>
-                    <span class="section-meta">6 разделов · Каталог</span>
+                    <span class="section-meta" id="tocMeta">6 разделов · Каталог</span>
                 </div>
                 <div class="toc-grid" id="tocGrid"></div>
             </section>
@@ -96,12 +110,12 @@
         </main>
 
         <footer class="site-footer">
-            <span>Gerodot535 · Бархатная Мастерская · Подготовлено для GitHub Pages</span>
+            <span id="footerText">Gerodot535 · Бархатная Мастерская · Подготовлено для GitHub Pages</span>
         </footer>
     </div>
 
     <!-- ПРОСМОТРЩИК ПРИМЕРОВ РЕГЕКСОВ -->
-    <div class="rx-lightbox" id="rxLightbox" hidden role="dialog" aria-modal="true" aria-label="Предпросмотр оформления регексов">
+    <div class="rx-lightbox" id="rxLightbox" hidden role="dialog" aria-modal="true" aria-label="Regex Theme Preview">
         <div class="rx-lightbox-backdrop" id="rxLightboxBackdrop"></div>
         <div class="rx-lightbox-dialog">
             <div class="rx-lightbox-bar">
@@ -109,21 +123,21 @@
                     <span class="rx-lightbox-pack" id="rxLightboxPack"></span>
                     <span class="rx-lightbox-caption" id="rxLightboxCaption"></span>
                 </div>
-                <button type="button" class="ghost-btn rx-lightbox-close" id="rxLightboxClose" aria-label="Закрыть предпросмотр">
+                <button type="button" class="ghost-btn rx-lightbox-close" id="rxLightboxClose" aria-label="Close">
                     <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="M18 6 6 18"/><path d="m6 6 12 12"/>
                     </svg>
-                    <span>Закрыть</span>
+                    <span id="rxLightboxCloseText">Закрыть</span>
                 </button>
             </div>
             <div class="rx-lightbox-stage" id="rxLightboxStage">
-                <button type="button" class="rx-nav-btn rx-nav-prev" id="rxLightboxPrev" aria-label="Предыдущий пример">
+                <button type="button" class="rx-nav-btn rx-nav-prev" id="rxLightboxPrev" aria-label="Previous">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="m15 18-6-6 6-6"/>
                     </svg>
                 </button>
                 <img class="rx-lightbox-img" id="rxLightboxImg" src="" alt="">
-                <button type="button" class="rx-nav-btn rx-nav-next" id="rxLightboxNext" aria-label="Следующий пример">
+                <button type="button" class="rx-nav-btn rx-nav-next" id="rxLightboxNext" aria-label="Next">
                     <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <path d="m9 18 6-6-6-6"/>
                     </svg>
@@ -133,6 +147,6 @@
         </div>
     </div>
 
-    <script src="app.js?v=1795889722"></script>
+    <script src="app.js?v=1795898786"></script>
 </body>
 </html>

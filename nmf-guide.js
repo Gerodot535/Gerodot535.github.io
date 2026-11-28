@@ -102,6 +102,18 @@ document.addEventListener('DOMContentLoaded', () => {
         if (backToc && !e.ctrlKey && !e.metaKey && !e.shiftKey && e.button === 0) {
             e.preventDefault();
             renderRoute(null, true);
+            return;
+        }
+
+        // 4. Language switch preserving active ?ch=...
+        const langSw = e.target.closest('[data-guide-lang-switch]');
+        if (langSw && !e.ctrlKey && !e.metaKey && !e.shiftKey && e.button === 0) {
+            e.preventDefault();
+            const targetFile = langSw.getAttribute('data-guide-lang-switch');
+            const nextLang = targetFile.includes('-en.') ? 'en' : 'ru';
+            try { localStorage.setItem('gerodot_lang', nextLang); } catch {}
+            const curCh = new URLSearchParams(window.location.search).get('ch');
+            window.location.href = curCh ? `${targetFile}?ch=${encodeURIComponent(curCh)}` : targetFile;
         }
     });
 

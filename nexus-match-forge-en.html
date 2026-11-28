@@ -1,0 +1,1226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NexusMatch Forge [Public Beta v1] — Interactive Guide · Gerodot535</title>
+    <link rel="stylesheet" href="styles.css?v=1795898142326">
+    <link rel="stylesheet" href="nmf-guide.css?v=1795898142326">
+</head>
+<body>
+
+    <div class="site-shell" id="guideTop">
+        <header class="topbar">
+            <div class="topbar-inner">
+                <a href="index.html?lang=en" class="brand" id="topBrandLink" title="Back to Velvet Sanctuary">
+                    <span class="brand-mark">
+                        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                            <polyline points="15 18 9 12 15 6"/>
+                        </svg>
+                    </span>
+                    <span>SANCTUARY</span>
+                </a>
+                <div class="topbar-actions">
+                    <a href="nexus-match-forge.html" class="ghost-btn" data-guide-lang-switch="nexus-match-forge.html" style="text-decoration:none" title="Переключить на русский язык">
+                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+                            <circle cx="12" cy="12" r="9"/><path d="M3.6 9h16.8M3.6 15h16.8"/><path d="M12 3a14.5 14.5 0 0 0 0 18 14.5 14.5 0 0 0 0-18Z"/>
+                        </svg>
+                        <span>RU</span>
+                    </a>
+                    <button type="button" class="ghost-btn" id="guideThemeBtn" title="Toggle Midnight Velvet and Daylight Paper theme">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true">
+                            <circle cx="12" cy="12" r="4"/>
+                            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/>
+                        </svg>
+                        <span>Light / Dark</span>
+                    </button>
+                </div>
+            </div>
+        </header>
+
+        <main class="container">
+            <div id="guideHubView">
+                <section class="guide-hero" aria-label="NexusMatch Forge">
+                    <div class="guide-hero-body">
+                        <div class="guide-badge-row">
+                            <span class="guide-badge">
+                                <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polygon points="12 2 15 8.5 22 9.3 17 14 18.2 21 12 17.7 5.8 21 7 14 2 9.3 9 8.5 12 2"/></svg>
+                                <span>SillyTavern Extension · Public Beta v1</span>
+                            </span>
+                            <span class="guide-badge">Complete Illustrated Guide</span>
+                        </div>
+                        <h1 class="guide-h1">NexusMatch Forge — Living Character, World & Scenario Studio</h1>
+                        <p class="guide-lead">
+                            Pick any chapter below to open it in a clean focused reading view without wall-of-text scrolling. Every showcase poster inside expands to full screen.
+                        </p>
+                        <div style="margin-top:12px;padding:11px 14px;border:1px solid var(--line-subtle);border-radius:var(--radius-md);background:var(--bg-elevated);font-size:13px;color:var(--text-muted);line-height:1.55">
+         <strong style="color:var(--text-main)">100% Native English UI Out of the Box:</strong> The live extension automatically runs in English (with an instant EN / RU toggle in the header). Showcase posters below were captured on the Russian test bench, so every poster caption and chapter walkthrough provides exact English button names and panel-by-panel translations.
+       </div>
+                        <div class="guide-toolbar">
+                            <a href="https://github.com/Gerodot535/st-nexus-match-forge" target="_blank" rel="noopener" class="enter-btn" style="text-decoration:none;width:auto;min-height:38px;padding:8px 16px;font-size:12.5px">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
+                                <span>GitHub · Install Extension</span>
+                            </a>
+                            <a href="downloads/guides/NexusMatch_Forge_EN_Guide.pdf" download class="ghost-btn" style="text-decoration:none;min-height:38px">
+                                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>
+                                <span>Download PDF Guide (EN)</span>
+                            </a>
+                            <a href="?ch=credits" class="ghost-btn" data-open-ch="credits" style="text-decoration:none;min-height:38px">
+                                <span>Setup & Credits</span>
+                            </a>
+                        </div>
+                    </div>
+                </section>
+
+                <section aria-labelledby="guideTocTitle">
+                    <div class="section-header">
+                        <h2 class="section-title" id="guideTocTitle">Guide Chapters</h2>
+                        <span class="section-meta">12 Chapters + Credits</span>
+                    </div>
+                    <div class="toc-grid">
+                    <a href="?ch=1" class="toc-item guide-card-link" data-open-ch="1">
+                        <span class="toc-left">
+                            <span class="toc-num">01</span>
+                            <span>
+                                <span class="toc-name">Home Studio, Profiles &amp; 8 Card Templates</span>
+                                <span class="toc-desc">13 calm palettes, languages, Anti-Slop shield, AI template extractor &amp; Story Intake</span>
+                            </span>
+                        </span>
+                        <span class="toc-status">Read chapter</span>
+                    </a>
+                    <a href="?ch=2" class="toc-item guide-card-link" data-open-ch="2">
+                        <span class="toc-left">
+                            <span class="toc-num">02</span>
+                            <span>
+                                <span class="toc-name">Built-In Art Studio &amp; SillyImages</span>
+                                <span class="toc-desc">Portrait inheritance, aspect ratios, up to 14 photo refs, or pure text-only play</span>
+                            </span>
+                        </span>
+                        <span class="toc-status">Read chapter</span>
+                    </a>
+                    <a href="?ch=3" class="toc-item guide-card-link" data-open-ch="3">
+                        <span class="toc-left">
+                            <span class="toc-num">03</span>
+                            <span>
+                                <span class="toc-name">Multiverse Swipes: Heroes &amp; Worlds</span>
+                                <span class="toc-desc">Character &amp; NPC-free world decks, match scores, menu tools &amp; stop-list training</span>
+                            </span>
+                        </span>
+                        <span class="toc-status">Read chapter</span>
+                    </a>
+                    <a href="?ch=4" class="toc-item guide-card-link" data-open-ch="4">
+                        <span class="toc-left">
+                            <span class="toc-num">04</span>
+                            <span>
+                                <span class="toc-name">Astral Gacha (1★–5★) &amp; Soul Fusion Altar</span>
+                                <span class="toc-desc">Independent banner, pity counter, Tag Prayer formula &amp; 2–3 character synthesis</span>
+                            </span>
+                        </span>
+                        <span class="toc-status">Read chapter</span>
+                    </a>
+                    <a href="?ch=5" class="toc-item guide-card-link" data-open-ch="5">
+                        <span class="toc-left">
+                            <span class="toc-num">05</span>
+                            <span>
+                                <span class="toc-name">Character from Photo (Vision Lab)</span>
+                                <span class="toc-desc">Turn any saved illustration or Pinterest find into a complete V2 character card</span>
+                            </span>
+                        </span>
+                        <span class="toc-status">Read chapter</span>
+                    </a>
+                    <a href="?ch=6" class="toc-item guide-card-link" data-open-ch="6">
+                        <span class="toc-left">
+                            <span class="toc-num">06</span>
+                            <span>
+                                <span class="toc-name">Concept Art Bureau: Outfits, Props &amp; Lore</span>
+                                <span class="toc-desc">Single reference sheets, multi-frame series &amp; clean literary notes without base64 bloat</span>
+                            </span>
+                        </span>
+                        <span class="toc-status">Read chapter</span>
+                    </a>
+                    <a href="?ch=7" class="toc-item guide-card-link" data-open-ch="7">
+                        <span class="toc-left">
+                            <span class="toc-num">07</span>
+                            <span>
+                                <span class="toc-name">Unified Collection &amp; Internal V2 Vault</span>
+                                <span class="toc-desc">Six tidy shelves: Matches, Gacha, Concepts, From Photo, Passed &amp; the V2 Safe</span>
+                            </span>
+                        </span>
+                        <span class="toc-status">Read chapter</span>
+                    </a>
+                    <a href="?ch=8" class="toc-item guide-card-link" data-open-ch="8">
+                        <span class="toc-left">
+                            <span class="toc-num">08</span>
+                            <span>
+                                <span class="toc-name">Blitz Interview: Psychology in Two Minutes</span>
+                                <span class="toc-desc">Context core switcher, AI multiple-choice checkboxes, custom answers &amp; skip tools</span>
+                            </span>
+                        </span>
+                        <span class="toc-status">Read chapter</span>
+                    </a>
+                    <a href="?ch=9" class="toc-item guide-card-link" data-open-ch="9">
+                        <span class="toc-left">
+                            <span class="toc-num">09</span>
+                            <span>
+                                <span class="toc-name">Idea &amp; AU Room: Four Workshops in One</span>
+                                <span class="toc-desc">Create from Idea, AU Porter with Greeting Sculptor, Manual V2 sheet &amp; Tavern Bot Editor</span>
+                            </span>
+                        </span>
+                        <span class="toc-status">Read chapter</span>
+                    </a>
+                    <a href="?ch=10" class="toc-item guide-card-link" data-open-ch="10">
+                        <span class="toc-left">
+                            <span class="toc-num">10</span>
+                            <span>
+                                <span class="toc-name">Live AU Case Study: Cyberpunk Seraphina</span>
+                                <span class="toc-desc">Porting default fantasy Seraphina into magic-free cyberpunk with 100% chat safety</span>
+                            </span>
+                        </span>
+                        <span class="toc-status">Read chapter</span>
+                    </a>
+                    <a href="?ch=11" class="toc-item guide-card-link" data-open-ch="11">
+                        <span class="toc-left">
+                            <span class="toc-num">11</span>
+                            <span>
+                                <span class="toc-name">Character Card V2 Editor: All 5 Sections</span>
+                                <span class="toc-desc">7 memory slots, cover crop, AI Translate, Soft AI Edit with Undo &amp; PNG/Tavern export</span>
+                            </span>
+                        </span>
+                        <span class="toc-status">Read chapter</span>
+                    </a>
+                    <a href="?ch=12" class="toc-item guide-card-link" data-open-ch="12">
+                        <span class="toc-left">
+                            <span class="toc-num">12</span>
+                            <span>
+                                <span class="toc-name">Complete Route Map &amp; 26 Combos</span>
+                                <span class="toc-desc">Zero forced rails: from instant 1-step builds to deep multi-studio pipelines</span>
+                            </span>
+                        </span>
+                        <span class="toc-status">Read chapter</span>
+                    </a>
+                    <a href="?ch=credits" class="toc-item guide-card-link" data-open-ch="credits">
+                        <span class="toc-left">
+                            <span class="toc-num">II</span>
+                            <span>
+                                <span class="toc-name">Installation, Public Beta v1 &amp; Community Credits</span>
+                                <span class="toc-desc">3-step SillyTavern setup, why Public Beta v1 &amp; warm thanks to community creators</span>
+                            </span>
+                        </span>
+                        <span class="toc-status">Open section</span>
+                    </a>
+                    </div>
+                </section>
+            </div>
+
+            <div id="guideReaderContainer">
+            <article class="reader-screen" id="screen-ch-1" data-ch-screen="1" hidden>
+                <div class="reader-topbar">
+                    <a href="nexus-match-forge-en.html" class="ghost-btn" data-back-toc style="text-decoration:none">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        <span>All Chapters</span>
+                    </a>
+                    <span class="reader-step-badge">Chapter 01 of 12</span>
+                </div>
+
+                <div class="chapter-drawer reader-card">
+                    <div class="reader-head">
+                        <span class="ch-kicker">Chapter 01 · Home Studio, Profile &amp; 8 Templates</span>
+                        <h2 class="reader-title">Home Studio, 13 Editorial Palettes, Format Profiles, 8 Card Templates &amp; Story Questionnaire</h2>
+                    </div>
+                    <div class="ch-content">
+                        <h3 class="ch-subhead">NexusMatch Forge — when creating characters, worlds, and RPG campaigns in SillyTavern stops feeling like a chore and becomes pure creative joy!</h3>
+                        <figure class="poster-figure">
+                            <button type="button" class="poster-btn" data-zoom-src="assets/nmf/01_intake_hero_banner.webp?v=1795898142326" data-zoom-cap="Home Studio (&quot;Studio&quot; tab): Top Profile drawer, Story Questionnaire, and the 7 Studio Workshop launch tiles (Russian test-bench UI shown; live extension runs in native English)">
+                                <img src="assets/nmf/01_intake_hero_banner.webp?v=1795898142326" alt="Home Studio (&quot;Studio&quot; tab): Top Profile drawer, Story Questionnaire, and the 7 Studio Workshop launch tiles (Russian test-bench UI shown; live extension runs in native English)" loading="lazy">
+                            </button>
+                            <figcaption class="poster-caption">
+                                <span>Home Studio (&quot;Studio&quot; tab): Top Profile drawer, Story Questionnaire, and the 7 Studio Workshop launch tiles (Russian test-bench UI shown; live extension runs in native English)</span>
+                                <button type="button" class="zoom-hint" data-zoom-src="assets/nmf/01_intake_hero_banner.webp?v=1795898142326" data-zoom-cap="Home Studio (&quot;Studio&quot; tab): Top Profile drawer, Story Questionnaire, and the 7 Studio Workshop launch tiles (Russian test-bench UI shown; live extension runs in native English)">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                                    <span>Enlarge</span>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <p>Ever wanted to dive into a fresh roleplay right away, only to freeze in front of blank Character Card fields — or feel tired of repetitive, cookie-cutter bots online?</p>
+                        <p>Meet <strong>NexusMatch Forge</strong>: a complete authorial character, world, and scenario studio right inside your SillyTavern! Zero harsh neon or visual clutter: you are greeted by <strong>13 calm editorial palettes</strong> (<em>Calm / Kit</em> daylight papers + <em>Gustave Doré</em> midnight charcoals, antique gold, velvet burgundy, and sage herbarium) built so your eyes stay relaxed both at noon and at 3 AM.</p>
+                        <figure class="poster-figure">
+                            <button type="button" class="poster-btn" data-zoom-src="assets/nmf/02_studio_3_themes.webp?v=1795898142326" data-zoom-cap="Three of the 13 built-in editorial palettes side by side: Daylight Paper, Velvet Dusk, and Midnight Charcoal &amp; Gold">
+                                <img src="assets/nmf/02_studio_3_themes.webp?v=1795898142326" alt="Three of the 13 built-in editorial palettes side by side: Daylight Paper, Velvet Dusk, and Midnight Charcoal &amp; Gold" loading="lazy">
+                            </button>
+                            <figcaption class="poster-caption">
+                                <span>Three of the 13 built-in editorial palettes side by side: Daylight Paper, Velvet Dusk, and Midnight Charcoal &amp; Gold</span>
+                                <button type="button" class="zoom-hint" data-zoom-src="assets/nmf/02_studio_3_themes.webp?v=1795898142326" data-zoom-cap="Three of the 13 built-in editorial palettes side by side: Daylight Paper, Velvet Dusk, and Midnight Charcoal &amp; Gold">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                                    <span>Enlarge</span>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <figure class="poster-figure">
+                            <button type="button" class="poster-btn" data-zoom-src="assets/nmf/13_profile_formats_banner.webp?v=1795898142326" data-zoom-cap="Top Drawer (&quot;Profile, Style &amp; Languages&quot;): Saved Profiles, Prefill vs. JSON Schema, 3 independent language fields, Anti-Slop editor, and the 8 V2 Card Templates">
+                                <img src="assets/nmf/13_profile_formats_banner.webp?v=1795898142326" alt="Top Drawer (&quot;Profile, Style &amp; Languages&quot;): Saved Profiles, Prefill vs. JSON Schema, 3 independent language fields, Anti-Slop editor, and the 8 V2 Card Templates" loading="lazy">
+                            </button>
+                            <figcaption class="poster-caption">
+                                <span>Top Drawer (&quot;Profile, Style &amp; Languages&quot;): Saved Profiles, Prefill vs. JSON Schema, 3 independent language fields, Anti-Slop editor, and the 8 V2 Card Templates</span>
+                                <button type="button" class="zoom-hint" data-zoom-src="assets/nmf/13_profile_formats_banner.webp?v=1795898142326" data-zoom-cap="Top Drawer (&quot;Profile, Style &amp; Languages&quot;): Saved Profiles, Prefill vs. JSON Schema, 3 independent language fields, Anti-Slop editor, and the 8 V2 Card Templates">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                                    <span>Enlarge</span>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <h3 class="ch-subhead">Top Drawer: &quot;Profile, Style &amp; Languages&quot; — set your authorial voice once across all sessions:</h3>
+                        <ul>
+                        <li><strong>Saved Profiles &amp; Dual LLM Transport:</strong> send prompts either <strong>through your active SillyTavern RP Preset (<code>Prefill</code> mode)</strong> — leveraging your preset's prose style and reasoning while automatically scrubbing any open chat's character/lorebook macros — or via token-lean <strong>Strict <code>Core JSON Schema</code></strong>.                        </li>
+                        <li><strong>Three Independent Language Controls:</strong> browse Swipes, Gacha, and Blitz in one language while synthesizing the final V2 Card and First Message directly in <strong>English</strong> to save context tokens (plus optional <strong><code>+1 Alt</code></strong> auto-translated greeting in a second language!). You can type any target language freely in your own words.                        </li>
+                        <li><strong>Literary Voice &amp; Formatting Rules:</strong> pick your narrative delivery (novelistic fanfic prose, RPG chronicle, etc. — every built-in style prompt is directly editable!), POV, <code>{{user}}</code> macro handling, and custom dialogue/thought formatting rules.                        </li>
+                        <li><strong>Editable &quot;Anti-Slop&quot; Shield:</strong> a built-in, fully editable negative writing filter applied across all 12 generators — banishing LLM clichés like the infamous <em>&quot;smell of ozone&quot;</em>, <em>&quot;shivers down the spine&quot;</em>, and melodramatic filler!                        </li>
+                        </ul>
+                        <h3 class="ch-subhead">8 Built-In V2 Card Templates + Custom Templates + AI Template Extractor from Any Bot:</h3>
+                        <p><em>(Card format &amp; word-budget settings apply cleanly during final V2 synthesis and in <code>Idea &amp; AU</code>, keeping lightweight Swipes and Gacha snappy!)</em></p>
+                        <ul>
+                        <li><strong>1. Full Dossier (19 Sections)</strong> — deep classic profile covering 19 structured sections from appearance, wardrobe, and psychology to fears, backstory, speech habits, and dynamic with <code>{{user}}</code>.                        </li>
+                        <li><strong>2. JED Hybrid (Chub Style)</strong> — modern community favorite: compact bulleted traits and visuals paired with rich literary paragraphs for backstory and chemistry.                        </li>
+                        <li><strong>3. Living Prose</strong> — zero dry tables: cohesive narrative paragraphs describing how the character thinks, speaks, and reacts under pressure.                        </li>
+                        <li><strong>4. XML Blocks</strong> — clean semantic tags (<code>&lt;identity&gt;</code>, <code>&lt;appearance&gt;</code>, <code>&lt;psychology&gt;</code>, <code>&lt;speech_style&gt;</code>) loved by Claude, Gemini, and DeepSeek for rock-solid detail retention.                        </li>
+                        <li><strong>5. Token-Lean Ali:Chat</strong> — minimal token footprint, maximum voice fidelity: concise core traits + 3 expressive <code>&lt;START&gt;</code> dialogue scenes.                        </li>
+                        <li><strong>6. Ensemble / Party (2–4 Characters)</strong> — multi-character structure inside a single card so the LLM never blends separate personalities or voices together.                        </li>
+                        <li><strong>7. World Sandbox</strong> — a complete NPC-free universe card: world laws, atmosphere, factions, locations, and organic encounterable NPCs.                        </li>
+                        <li><strong>8. RPG Game Master</strong> — a ready-to-play tabletop/text RPG GM engine packed inside a standard V2 card, complete with world rules, hazards, quests, and turn summaries without godmodding <code>{{user}}</code>.                        </li>
+                        <li><strong>100% Template Freedom:</strong> inspect and edit any built-in template prompt via <strong>&quot;Template Prompt&quot;</strong>, build your own via <strong>&quot;+ Custom Template&quot;</strong>, or tap <strong>&quot;Extract Template from Char (AI)&quot;</strong> — pick any favorite bot in your SillyTavern (or upload a PNG/JSON), and the AI strips away its name and lore to save its pure structural skeleton for your own future characters!                        </li>
+                        </ul>
+                        <figure class="poster-figure">
+                            <button type="button" class="poster-btn" data-zoom-src="assets/nmf/03_intake_full_spread.webp?v=1795898142326" data-zoom-cap="Single-sheet &quot;Story Questionnaire&quot; (Setting/Genres, Plot/Role, Traits/Tropes, Story Dynamic modes, Stop-List) + &quot;Choose Creation Mode&quot; hub">
+                                <img src="assets/nmf/03_intake_full_spread.webp?v=1795898142326" alt="Single-sheet &quot;Story Questionnaire&quot; (Setting/Genres, Plot/Role, Traits/Tropes, Story Dynamic modes, Stop-List) + &quot;Choose Creation Mode&quot; hub" loading="lazy">
+                            </button>
+                            <figcaption class="poster-caption">
+                                <span>Single-sheet &quot;Story Questionnaire&quot; (Setting/Genres, Plot/Role, Traits/Tropes, Story Dynamic modes, Stop-List) + &quot;Choose Creation Mode&quot; hub</span>
+                                <button type="button" class="zoom-hint" data-zoom-src="assets/nmf/03_intake_full_spread.webp?v=1795898142326" data-zoom-cap="Single-sheet &quot;Story Questionnaire&quot; (Setting/Genres, Plot/Role, Traits/Tropes, Story Dynamic modes, Stop-List) + &quot;Choose Creation Mode&quot; hub">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                                    <span>Enlarge</span>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <h3 class="ch-subhead">Session &quot;Story Questionnaire&quot; &amp; &quot;Choose Creation Mode&quot; Hub — zero mandatory fields:</h3>
+                        <p>Fill in only what matters to you today (<code>Setting, Era &amp; Genres</code>, <code>Plot &amp; Your Role</code>, <code>Traits, Archetype &amp; Tropes</code>, <code>Unified Stop-List</code>), tap interactive tag chips, and leave everything else blank for the AI's imagination. Zero forced romance on sight: <strong>Story Dynamic</strong> defaults to neutral <strong><code>Plot &amp; Natural Flow</code></strong>, while letting you pick <code>Pure Plot / No Romance</code>, <code>Conflict / Rivalry</code>, <code>Slow Burn</code>, <code>Enemies to Lovers</code>, <code>Romance / Flirt</code>, blend modes via <strong><code>+ Combination</code></strong>, or write your own via <strong><code>+ Custom</code></strong>!</p>
+                        <p>From the Home Studio, all 7 rooms open in one tap: <strong><code>Swipes</code></strong>, <strong><code>Gacha Summon</code></strong>, <strong><code>Character from Photo</code></strong>, <strong><code>Concept Art Lab</code></strong>, <strong><code>Blitz Quiz</code></strong>, <strong><code>Idea &amp; AU</code></strong>, and <strong><code>Art Studio</code></strong>.</p>
+
+                    </div>
+                </div>
+
+                <nav class="reader-bottom-nav" aria-label="Chapter navigation">
+                    <span></span>
+                    <a href="nexus-match-forge-en.html" class="ghost-btn reader-nav-btn" data-back-toc style="text-decoration:none">
+                        <span>Contents</span>
+                    </a>
+                    <a href="?ch=2" class="enter-btn reader-nav-btn" data-open-ch="2" style="text-decoration:none;width:auto">
+                        <span>Chapter 02</span>
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                    </a>
+                </nav>
+            </article>
+
+            <article class="reader-screen" id="screen-ch-2" data-ch-screen="2" hidden>
+                <div class="reader-topbar">
+                    <a href="nexus-match-forge-en.html" class="ghost-btn" data-back-toc style="text-decoration:none">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        <span>All Chapters</span>
+                    </a>
+                    <span class="reader-step-badge">Chapter 02 of 12</span>
+                </div>
+
+                <div class="chapter-drawer reader-card">
+                    <div class="reader-head">
+                        <span class="ch-kicker">Chapter 02 · Illustrations &amp; Visual References</span>
+                        <h2 class="reader-title">Built-In Art Studio &amp; SillyImages Integration</h2>
+                    </div>
+                    <div class="ch-content">
+                        <h3 class="ch-subhead">Where all portraits and concept sheets come from, who built the image engine, and how to play with or without image generation!</h3>
+                        <figure class="poster-figure">
+                            <button type="button" class="poster-btn" data-zoom-src="assets/nmf/16_art_workshop_banner.webp?v=1795898142326" data-zoom-cap="&quot;Art Studio&quot; room: Auto-Art toggle, Fandom Name/Brand Shield, SillyImages profile &amp; style inheritance, dynamic Aspect Ratios, and up to 14 Appearance Photo References">
+                                <img src="assets/nmf/16_art_workshop_banner.webp?v=1795898142326" alt="&quot;Art Studio&quot; room: Auto-Art toggle, Fandom Name/Brand Shield, SillyImages profile &amp; style inheritance, dynamic Aspect Ratios, and up to 14 Appearance Photo References" loading="lazy">
+                            </button>
+                            <figcaption class="poster-caption">
+                                <span>&quot;Art Studio&quot; room: Auto-Art toggle, Fandom Name/Brand Shield, SillyImages profile &amp; style inheritance, dynamic Aspect Ratios, and up to 14 Appearance Photo References</span>
+                                <button type="button" class="zoom-hint" data-zoom-src="assets/nmf/16_art_workshop_banner.webp?v=1795898142326" data-zoom-cap="&quot;Art Studio&quot; room: Auto-Art toggle, Fandom Name/Brand Shield, SillyImages profile &amp; style inheritance, dynamic Aspect Ratios, and up to 14 Appearance Photo References">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                                    <span>Enlarge</span>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <ul>
+                        <li><strong>Important — Powered by <code>SillyImages</code>:</strong> NexusMatch Forge never copies or stores your image API keys. Instead, it integrates cleanly with the standalone third-party SillyTavern extension <strong>SillyImages (&quot;Inline Image Generation&quot;, v3.0+)</strong> by <strong>local &amp; astera</strong> (<a href="https://github.com/0xl0cal/sillyimages" target="_blank" rel="noopener">github.com/0xl0cal/sillyimages</a>). Install <code>SillyImages</code> in SillyTavern and configure your preferred provider there (<code>Gemini / Nano Banana 2</code>, <code>OpenRouter</code>, <code>OpenAI / GPT Image / DALL-E</code>, <code>NovelAI V4.5 / V5</code>, <code>Naistera</code>, <code>xAI Grok Imagine</code>, <code>Electron Hub</code>, <code>AUTOMATIC1111 / Forge</code>, <code>Pollinations</code>, etc.), and our <strong><code>Art Studio</code></strong> automatically inherits its active connection profile, style presets, aspect ratios, and reference libraries!                        </li>
+                        <li><strong>What if I don't use <code>SillyImages</code> or any image generator?</strong> Illustrations are <strong>100% optional</strong>! Without an image backend, NexusMatch Forge runs seamlessly in text-only mode: cards receive an editorial monogram cover, an English <code>image_prompt</code> is quietly saved inside every card for later use, and you can attach any downloaded artwork from your phone or PC with zero compression anytime!                        </li>
+                        </ul>
+                        <h3 class="ch-subhead">Inside &quot;Art Studio&quot; — 3 Clean Configuration Steps:</h3>
+                        <ul>
+                        <li><strong>1. &quot;Portrait Generation Source&quot;:</strong>
+                            <ul>
+                                <li><strong>Toggle &quot;Generate cards with ready artwork&quot;</strong> — turn ON to render portraits automatically during Swipes and Gacha, or turn OFF to browse fast text cards and render portraits via the <code>•••</code> menu only for favorites you love!</li>
+                                <li><strong>Toggle &quot;Visual-only art prompt (strip names &amp; brands for Gemini)&quot;</strong> — fandom shield for strict image censors: keeps real canon character and franchise names intact in your card text, while sending pure visual appearance descriptions to the image generator so strict filters don't reject the render.</li>
+                                <li><strong>Active Profile &amp; Style Preset from <code>SillyImages</code>:</strong> reads your active <code>SillyImages</code> profile and style preset, warns you if you have unsaved edits in <code>SillyImages</code>, and provides a one-tap <strong>&quot;Refresh from SillyImages&quot;</strong> button.</li>
+                            </ul>
+                        </li>
+                        <li><strong>2. &quot;Aspect Ratio &amp; Framing&quot;:</strong>
+                            <ul>
+                                <li><strong>Generated Art Aspect Ratio</strong> — dynamically adapts to the exact ratios supported by your active <code>SillyImages</code> provider/model (up to all <strong>14 ratios</strong> and <code>2K</code> resolution inheritance, including vertical <code>2:3</code> portraits).</li>
+                                <li><strong>Card Portrait Framing</strong> — choose how portraits align inside showcase tiles while keeping the underlying PNG 100% uncompressed.</li>
+                            </ul>
+                        </li>
+                        <li><strong>3. &quot;Appearance Photo References&quot; (up to 14 photos) &amp; Advanced Drawer:</strong>
+                            <ul>
+                                <li>Pick up to <strong>14 reference images</strong> with live thumbnails straight from your <code>SillyImages</code> library (even references currently toggled off in chat!) or upload your own custom reference photo for consistent facial features or art style;</li>
+                                <li>Under the <strong>&quot;Advanced: Negative Prompt &amp; Style Wrapping&quot;</strong> drawer, select a <code>SillyImages</code> negative preset, add custom negative tags, and choose style placement.</li>
+                            </ul>
+                        </li>
+                        </ul>
+
+                    </div>
+                </div>
+
+                <nav class="reader-bottom-nav" aria-label="Chapter navigation">
+                    <a href="?ch=1" class="ghost-btn reader-nav-btn" data-open-ch="1" style="text-decoration:none">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        <span>Chapter 01</span>
+                    </a>
+                    <a href="nexus-match-forge-en.html" class="ghost-btn reader-nav-btn" data-back-toc style="text-decoration:none">
+                        <span>Contents</span>
+                    </a>
+                    <a href="?ch=3" class="enter-btn reader-nav-btn" data-open-ch="3" style="text-decoration:none;width:auto">
+                        <span>Chapter 03</span>
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                    </a>
+                </nav>
+            </article>
+
+            <article class="reader-screen" id="screen-ch-3" data-ch-screen="3" hidden>
+                <div class="reader-topbar">
+                    <a href="nexus-match-forge-en.html" class="ghost-btn" data-back-toc style="text-decoration:none">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        <span>All Chapters</span>
+                    </a>
+                    <span class="reader-step-badge">Chapter 03 of 12</span>
+                </div>
+
+                <div class="chapter-drawer reader-card">
+                    <div class="reader-head">
+                        <span class="ch-kicker">Chapter 03 · First Discovery Mode</span>
+                        <h2 class="reader-title">Multiverse Swipes: Characters, Worlds &amp; Every Button Explained</h2>
+                    </div>
+                    <div class="ch-content">
+                        <h3 class="ch-subhead">Swipe across the multiverse: discover characters, NPC-free worlds, and RPG campaigns in two taps!</h3>
+                        <figure class="poster-figure">
+                            <button type="button" class="poster-btn" data-zoom-src="assets/nmf/07_swipes_hero_pair.webp?v=1795898142326" data-zoom-cap="&quot;Swipes&quot; mode (Characters): 94% Match score, direct voice quote, scenario pitch, collapsible Appearance spoiler, top-right [•••] menu, and Pass / Build / Like buttons">
+                                <img src="assets/nmf/07_swipes_hero_pair.webp?v=1795898142326" alt="&quot;Swipes&quot; mode (Characters): 94% Match score, direct voice quote, scenario pitch, collapsible Appearance spoiler, top-right [•••] menu, and Pass / Build / Like buttons" loading="lazy">
+                            </button>
+                            <figcaption class="poster-caption">
+                                <span>&quot;Swipes&quot; mode (Characters): 94% Match score, direct voice quote, scenario pitch, collapsible Appearance spoiler, top-right [•••] menu, and Pass / Build / Like buttons</span>
+                                <button type="button" class="zoom-hint" data-zoom-src="assets/nmf/07_swipes_hero_pair.webp?v=1795898142326" data-zoom-cap="&quot;Swipes&quot; mode (Characters): 94% Match score, direct voice quote, scenario pitch, collapsible Appearance spoiler, top-right [•••] menu, and Pass / Build / Like buttons">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                                    <span>Enlarge</span>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <p>When people hear &quot;swipe deck&quot;, they often think only of dating apps — in <strong>NexusMatch Forge</strong>, <strong><code>Swipes</code></strong> acts as a fast, zero-pressure multiverse radar with <strong>no forced romance</strong>:</p>
+                        <ul>
+                        <li><strong>What you can swipe for:</strong> hunt for vivid <strong>characters</strong> across any dynamic (detective partners, rivals, found family, grimdark survival, or slow burn), OR swipe for <strong>entire NPC-free World Sandboxes and Tabletop RPG Engines</strong> complete with custom laws, factions, and mysteries (like the surreal metropolis <em>&quot; Wonderland-404&quot;</em> shown below!).                        </li>
+                        </ul>
+                        <figure class="poster-figure">
+                            <button type="button" class="poster-btn" data-zoom-src="assets/nmf/08_swipes_world_solo.webp?v=1795898142326" data-zoom-cap="&quot;Swipes&quot; mode (NPC-Free World Sandbox): Swiping an entire surreal metropolis setting (&quot;Wonderland-404&quot;) with custom world laws and factions">
+                                <img src="assets/nmf/08_swipes_world_solo.webp?v=1795898142326" alt="&quot;Swipes&quot; mode (NPC-Free World Sandbox): Swiping an entire surreal metropolis setting (&quot;Wonderland-404&quot;) with custom world laws and factions" loading="lazy">
+                            </button>
+                            <figcaption class="poster-caption">
+                                <span>&quot;Swipes&quot; mode (NPC-Free World Sandbox): Swiping an entire surreal metropolis setting (&quot;Wonderland-404&quot;) with custom world laws and factions</span>
+                                <button type="button" class="zoom-hint" data-zoom-src="assets/nmf/08_swipes_world_solo.webp?v=1795898142326" data-zoom-cap="&quot;Swipes&quot; mode (NPC-Free World Sandbox): Swiping an entire surreal metropolis setting (&quot;Wonderland-404&quot;) with custom world laws and factions">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                                    <span>Enlarge</span>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <ul>
+                        <li><strong>Start with or without a Questionnaire:</strong> at the top bar you always have <strong>&quot;Questionnaire&quot;</strong> (opens your Story Questionnaire right over Swipes to tweak genres on the fly) and <strong>&quot;Passed&quot;</strong> archive with a live counter. Want pure surprise on a completely empty form? Tap <strong>&quot;Random Batch&quot;</strong> right on the empty deck!                        </li>
+                        </ul>
+                        <h3 class="ch-subhead">&quot;Deck Settings&quot; Drawer — Full Control Over Batches &amp; Tokens:</h3>
+                        <ul>
+                        <li><strong>One-Time Focus for Next Batch:</strong> add a quick nudge just for the next draw (e.g., <em>&quot;night lighthouse keeper&quot;</em> or a specific character name) without altering your main Story Questionnaire.                        </li>
+                        <li><strong>Batch Size (<code>1</code>, <code>3</code>, or <code>5</code> cards):</strong> draw one candidate at a time or fan out 3–5 distinct concepts in a single request.                        </li>
+                        <li><strong>Toggle &quot;Auto-fetch next batch (endless deck)&quot;:</strong> OFF by default so NexusMatch Forge never spends your API quota uninvited. Turn it ON for seamless background refills!                        </li>
+                        <li><strong>Toggle &quot;Allow identical names (variations of one hero)&quot;:</strong> OFF by default for fresh casts; turn ON when hunting for the perfect AU or interpretation of one specific character or canon!                        </li>
+                        <li><strong>&quot;Draw More&quot; Button:</strong> top up your queue anytime before reaching the end of the stack.                        </li>
+                        </ul>
+                        <h3 class="ch-subhead">Card Anatomy &amp; The Hidden Top-Right <code>•••</code> Menu:</h3>
+                        <ul>
+                        <li><strong>At a Glance:</strong> match score (<strong>94% MATCH</strong>), uncompressed portrait (tap to open fullscreen Lightbox!), name, archetype subtitle, <strong>direct character quote</strong> to test their voice, scenario hook with your role, collapsible <strong>&quot;Appearance / Visuals&quot;</strong> spoiler, and trait tags.                        </li>
+                        <li><strong>Top-Right <code>•••</code> Menu on the Portrait</strong> — a Swiss-Army knife right inside the deck:
+                            <ul>
+                                <li><strong>&quot;Render Art&quot; / &quot;Rerender Art&quot;</strong> (plus <strong>&quot;Stop&quot;</strong> to abort just that image);</li>
+                                <li><strong>&quot;Upload Custom Photo&quot;</strong> — attach any image from your phone or PC;</li>
+                                <li><strong>&quot;Crop&quot;</strong> — adjust portrait framing non-destructively without trimming pixels;</li>
+                                <li><strong>&quot;Edit Preview&quot;</strong> — tweak the candidate's name, quote, visuals, or pitch on the spot;</li>
+                                <li><strong>&quot;Send to Blitz&quot;</strong> and <strong>&quot;Send to Concept Lab&quot;</strong> — jump straight into deep psychology or outfit/prop sheets!</li>
+                            </ul>
+                        </li>
+                        </ul>
+                        <h3 class="ch-subhead">Touch Gestures, Three Decision Buttons &amp; Disliked-Tag Learning:</h3>
+                        <ul>
+                        <li>Swipe cards left/right at 60fps or use the three bottom buttons:
+                            <ul>
+                                <li><strong>&quot;Pass&quot; (swipe left)</strong> — moves the card to the Passed Archive and pops up a <strong>smart feedback bar</strong>: tap <strong>&quot;Undo&quot;</strong> if you slipped, or tap any of the rejected card's tags to add them straight to your <strong>Stop-List</strong> so the AI stops offering that trope!</li>
+                                <li><strong>&quot;Build&quot; (center)</strong> — instant spark? Synthesizes the full Character Card V2 right away using your chosen template and greeting settings.</li>
+                                <li><strong>&quot;Like / To Matches&quot; (swipe right)</strong> — saves the candidate to your Matches Collection at zero token cost while you keep swiping.</li>
+                            </ul>
+                        </li>
+                        </ul>
+                        <figure class="poster-figure">
+                            <button type="button" class="poster-btn" data-zoom-src="assets/nmf/09_matches_greek_banner.webp?v=1795898142326" data-zoom-cap="&quot;Collection -&gt; Matches&quot; showcase: Saved favorite heroes &amp; worlds with &quot;With Art&quot; filter, search, quick Blitz handoff, and one-tap &quot;BUILD&quot; V2 button">
+                                <img src="assets/nmf/09_matches_greek_banner.webp?v=1795898142326" alt="&quot;Collection -&gt; Matches&quot; showcase: Saved favorite heroes &amp; worlds with &quot;With Art&quot; filter, search, quick Blitz handoff, and one-tap &quot;BUILD&quot; V2 button" loading="lazy">
+                            </button>
+                            <figcaption class="poster-caption">
+                                <span>&quot;Collection -&gt; Matches&quot; showcase: Saved favorite heroes &amp; worlds with &quot;With Art&quot; filter, search, quick Blitz handoff, and one-tap &quot;BUILD&quot; V2 button</span>
+                                <button type="button" class="zoom-hint" data-zoom-src="assets/nmf/09_matches_greek_banner.webp?v=1795898142326" data-zoom-cap="&quot;Collection -&gt; Matches&quot; showcase: Saved favorite heroes &amp; worlds with &quot;With Art&quot; filter, search, quick Blitz handoff, and one-tap &quot;BUILD&quot; V2 button">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                                    <span>Enlarge</span>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <ul>
+                        <li><strong>Matches Showcase &amp; &quot;Passed&quot; Recovery Archive:</strong> all liked candidates live in <strong>&quot;Matches&quot;</strong> (with <em>&quot;With Art&quot;</em> filter, search, and sorting) — tap any tile to open its full dossier, edit with the pencil icon, send to Blitz/Concept Lab, or tap <strong>&quot;BUILD&quot;</strong>. Changed your mind about a skipped card? Recover anyone in one tap from <strong>&quot;Passed&quot;</strong>!                        </li>
+                        </ul>
+
+                    </div>
+                </div>
+
+                <nav class="reader-bottom-nav" aria-label="Chapter navigation">
+                    <a href="?ch=2" class="ghost-btn reader-nav-btn" data-open-ch="2" style="text-decoration:none">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        <span>Chapter 02</span>
+                    </a>
+                    <a href="nexus-match-forge-en.html" class="ghost-btn reader-nav-btn" data-back-toc style="text-decoration:none">
+                        <span>Contents</span>
+                    </a>
+                    <a href="?ch=4" class="enter-btn reader-nav-btn" data-open-ch="4" style="text-decoration:none;width:auto">
+                        <span>Chapter 04</span>
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                    </a>
+                </nav>
+            </article>
+
+            <article class="reader-screen" id="screen-ch-4" data-ch-screen="4" hidden>
+                <div class="reader-topbar">
+                    <a href="nexus-match-forge-en.html" class="ghost-btn" data-back-toc style="text-decoration:none">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        <span>All Chapters</span>
+                    </a>
+                    <span class="reader-step-badge">Chapter 04 of 12</span>
+                </div>
+
+                <div class="chapter-drawer reader-card">
+                    <div class="reader-head">
+                        <span class="ch-kicker">Chapter 04 · Second Mode &amp; Soul Alchemy</span>
+                        <h2 class="reader-title">Astral Gacha Summon &amp; Soul Fusion Altar</h2>
+                    </div>
+                    <div class="ch-content">
+                        <h3 class="ch-subhead">Design your own Gacha banner, summon rare archetypes by tag formulas, and fuse 2–3 souls on the Altar!</h3>
+                        <figure class="poster-figure">
+                            <button type="button" class="poster-btn" data-zoom-src="assets/nmf/04_gacha_hero_banner.webp?v=1795898142326" data-zoom-cap="&quot;Gacha Summon&quot; room: Isolated Gacha Summon Questionnaire, Fair Pity 4★/5★ meter, Rules &amp; Timer tab, and Wish x1 / Wish x3 altar">
+                                <img src="assets/nmf/04_gacha_hero_banner.webp?v=1795898142326" alt="&quot;Gacha Summon&quot; room: Isolated Gacha Summon Questionnaire, Fair Pity 4★/5★ meter, Rules &amp; Timer tab, and Wish x1 / Wish x3 altar" loading="lazy">
+                            </button>
+                            <figcaption class="poster-caption">
+                                <span>&quot;Gacha Summon&quot; room: Isolated Gacha Summon Questionnaire, Fair Pity 4★/5★ meter, Rules &amp; Timer tab, and Wish x1 / Wish x3 altar</span>
+                                <button type="button" class="zoom-hint" data-zoom-src="assets/nmf/04_gacha_hero_banner.webp?v=1795898142326" data-zoom-cap="&quot;Gacha Summon&quot; room: Isolated Gacha Summon Questionnaire, Fair Pity 4★/5★ meter, Rules &amp; Timer tab, and Wish x1 / Wish x3 altar">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                                    <span>Enlarge</span>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <p>Tired of predictable &quot;perfect protagonists&quot; LLMs default to? <strong><code>Gacha Summon</code></strong> is built for bold archetypes, high-stakes variety, and surprise combinations!</p>
+                        <h3 class="ch-subhead">&quot;Gacha Questionnaire &amp; Rules&quot; Drawer (Two Tabs Above the Summoning Circle):</h3>
+                        <ul>
+                        <li><strong>Tab 1 — &quot;Summon Questionnaire&quot; (100% Isolated from Swipes!):</strong>
+                            <ul>
+                                <li>Everything set here stays <strong>strictly inside Gacha</strong> and never leaks into your main Story Questionnaire;</li>
+                                <li>Pick <strong>Banner Target</strong> (Character, World/RPG, or Legendary Living Artifact), setting/universe, genders, content rating, <strong>independent Story Dynamic</strong>, custom banner notes, and <strong>Banner Bans</strong>;</li>
+                                <li>Tap <strong>&quot;Clear (Pure Random)&quot;</strong> to leave the banner blank and summon purely from your tag prayer across all genres!</li>
+                            </ul>
+                        </li>
+                        <li><strong>Tab 2 — &quot;Rules &amp; Timer&quot;:</strong>
+                            <ul>
+                                <li><strong>Banner Luck Mode:</strong> e.g., <em>Fair Pity</em> (every 10th summon without high rarity guarantees a <strong>4★ or 5★</strong> drop marked on the golden pity meter!) or boosted luck modes;</li>
+                                <li><strong>Toggle &quot;Allow identical names&quot;:</strong> roll multiple rarities and interpretations of a single beloved character;</li>
+                                <li><strong>Toggle &quot;Timed Wish Cap &amp; Regen&quot;:</strong> turn ON for authentic gacha resource tension with regenerating Wishes, or turn OFF in one tap for unlimited free summoning! Includes an optional high-stakes sacrifice failure risk toggle.</li>
+                            </ul>
+                        </li>
+                        </ul>
+                        <figure class="poster-figure">
+                            <button type="button" class="poster-btn" data-zoom-src="assets/nmf/06_gacha_wish_closeup.webp?v=1795898142326" data-zoom-cap="&quot;Tag Prayer&quot; formula (&quot;+&quot; tags with contextual chips &amp; random dice) + interactive card-back reveal after summoning">
+                                <img src="assets/nmf/06_gacha_wish_closeup.webp?v=1795898142326" alt="&quot;Tag Prayer&quot; formula (&quot;+&quot; tags with contextual chips &amp; random dice) + interactive card-back reveal after summoning" loading="lazy">
+                            </button>
+                            <figcaption class="poster-caption">
+                                <span>&quot;Tag Prayer&quot; formula (&quot;+&quot; tags with contextual chips &amp; random dice) + interactive card-back reveal after summoning</span>
+                                <button type="button" class="zoom-hint" data-zoom-src="assets/nmf/06_gacha_wish_closeup.webp?v=1795898142326" data-zoom-cap="&quot;Tag Prayer&quot; formula (&quot;+&quot; tags with contextual chips &amp; random dice) + interactive card-back reveal after summoning">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                                    <span>Enlarge</span>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <h3 class="ch-subhead">&quot;Tag Prayer&quot;, Honest <code>1★–5★</code> Scale &amp; Interactive Card Reveal:</h3>
+                        <ul>
+                        <li><strong>3–10 Tag Formula Separated by <code>+</code>:</strong> type your summon formula, tap smart contextual tag chips suggested on the fly, or roll the random dice button.                        </li>
+                        <li><strong>&quot;Wish x1&quot; &amp; &quot;Wish x3&quot; Buttons:</strong> watch the rarity comet streak across the sanctum and tap the sealed card back to reveal your summon!                        </li>
+                        <li><strong>Honest <code>1★–5★</code> Narrative Scale:</strong> your chosen tags are always respected, while star rarity shifts the character's <strong>in-world stature, stakes, and scale</strong> — from gritty dockside mechanics and street mercenaries (<strong>1★–2★</strong>) to seasoned captains (<strong>3★–4★</strong>) and cosmic sovereigns (<strong>5★</strong>). During final V2 card synthesis, meta star labels stay strictly on the showcase and never pollute roleplay prose!                        </li>
+                        </ul>
+                        <figure class="poster-figure">
+                            <button type="button" class="poster-btn" data-zoom-src="assets/nmf/05_gacha_collection_spread.webp?v=1795898142326" data-zoom-cap="&quot;Collection -&gt; Gacha&quot; showcase: 1★–5★ rarity filters, duplicate Wish sacrifice (+1..+5), and the &quot;Soul Fusion Altar&quot; combining 2–3 donor cards">
+                                <img src="assets/nmf/05_gacha_collection_spread.webp?v=1795898142326" alt="&quot;Collection -&gt; Gacha&quot; showcase: 1★–5★ rarity filters, duplicate Wish sacrifice (+1..+5), and the &quot;Soul Fusion Altar&quot; combining 2–3 donor cards" loading="lazy">
+                            </button>
+                            <figcaption class="poster-caption">
+                                <span>&quot;Collection -&gt; Gacha&quot; showcase: 1★–5★ rarity filters, duplicate Wish sacrifice (+1..+5), and the &quot;Soul Fusion Altar&quot; combining 2–3 donor cards</span>
+                                <button type="button" class="zoom-hint" data-zoom-src="assets/nmf/05_gacha_collection_spread.webp?v=1795898142326" data-zoom-cap="&quot;Collection -&gt; Gacha&quot; showcase: 1★–5★ rarity filters, duplicate Wish sacrifice (+1..+5), and the &quot;Soul Fusion Altar&quot; combining 2–3 donor cards">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                                    <span>Enlarge</span>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <ul>
+                        <li><strong>Soul Fusion Altar &amp; Wish Sacrifice:</strong> place <strong>2–3 donor cards</strong> (from Gacha, Matches, Photo Lab, or <strong>any existing character in your SillyTavern!</strong>) onto the <strong>Altar</strong> to transmute their traits and visual references into a brand-new original heir — or sacrifice spare pulls for <strong>+1 to +5 bonus Wishes</strong>!                        </li>
+                        </ul>
+
+                    </div>
+                </div>
+
+                <nav class="reader-bottom-nav" aria-label="Chapter navigation">
+                    <a href="?ch=3" class="ghost-btn reader-nav-btn" data-open-ch="3" style="text-decoration:none">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        <span>Chapter 03</span>
+                    </a>
+                    <a href="nexus-match-forge-en.html" class="ghost-btn reader-nav-btn" data-back-toc style="text-decoration:none">
+                        <span>Contents</span>
+                    </a>
+                    <a href="?ch=5" class="enter-btn reader-nav-btn" data-open-ch="5" style="text-decoration:none;width:auto">
+                        <span>Chapter 05</span>
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                    </a>
+                </nav>
+            </article>
+
+            <article class="reader-screen" id="screen-ch-5" data-ch-screen="5" hidden>
+                <div class="reader-topbar">
+                    <a href="nexus-match-forge-en.html" class="ghost-btn" data-back-toc style="text-decoration:none">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        <span>All Chapters</span>
+                    </a>
+                    <span class="reader-step-badge">Chapter 05 of 12</span>
+                </div>
+
+                <div class="chapter-drawer reader-card">
+                    <div class="reader-head">
+                        <span class="ch-kicker">Chapter 05 · Third Mode (Vision Lab)</span>
+                        <h2 class="reader-title">Third Mode: &quot;Character from Photo&quot; (Vision Lab)</h2>
+                    </div>
+                    <div class="ch-content">
+                        <h3 class="ch-subhead">Found an inspiring character illustration on Pinterest, drew your own OC, or playing without an image generator? Turn any picture into a full V2 card in one click!</h3>
+                        <figure class="poster-figure">
+                            <button type="button" class="poster-btn" data-zoom-src="assets/nmf/14_photo_hero_cowboy_banner.webp?v=1795898142326" data-zoom-cap="&quot;Character from Photo&quot; (Vision Lab): Uploaded cowboy artwork -&gt; optional one-line hint -&gt; synthesized 1,000+ word V2 profile (Colton &quot;Colt&quot; Hayward) with uncompressed cover">
+                                <img src="assets/nmf/14_photo_hero_cowboy_banner.webp?v=1795898142326" alt="&quot;Character from Photo&quot; (Vision Lab): Uploaded cowboy artwork -&gt; optional one-line hint -&gt; synthesized 1,000+ word V2 profile (Colton &quot;Colt&quot; Hayward) with uncompressed cover" loading="lazy">
+                            </button>
+                            <figcaption class="poster-caption">
+                                <span>&quot;Character from Photo&quot; (Vision Lab): Uploaded cowboy artwork -&gt; optional one-line hint -&gt; synthesized 1,000+ word V2 profile (Colton &quot;Colt&quot; Hayward) with uncompressed cover</span>
+                                <button type="button" class="zoom-hint" data-zoom-src="assets/nmf/14_photo_hero_cowboy_banner.webp?v=1795898142326" data-zoom-cap="&quot;Character from Photo&quot; (Vision Lab): Uploaded cowboy artwork -&gt; optional one-line hint -&gt; synthesized 1,000+ word V2 profile (Colton &quot;Colt&quot; Hayward) with uncompressed cover">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                                    <span>Enlarge</span>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <p><em>(Note: Automatic visual reading uses your connected text LLM's multimodal <strong>Vision</strong> capability — such as Gemini, Claude, GPT-4o, Grok Vision, etc. If your active LLM is text-only, simply type a few words in the notes box and NexusMatch Forge builds the card from your notes while embedding your uncompressed artwork as the V2 cover!)</em></p>
+                        <h3 class="ch-subhead">Every Control on the &quot;Character from Photo&quot; Desk:</h3>
+                        <ul>
+                        <li><strong>Non-Destructive Source Handling:</strong> upload any image from your device (or tap <strong>&quot;Use Photo from Concept Lab&quot;</strong>). Use <strong>&quot;Replace&quot;</strong>, the trash icon, or <strong>&quot;Clear Desk&quot;</strong> in the header to prep for a new character while keeping all previous creations safe in your Collection!                        </li>
+                        <li><strong>&quot;Who to make them, personality &amp; hook (a few strokes)&quot; Field:</strong> zero mandatory walls of text — drop one casual sentence (<em>&quot;Sweet cowboy who catches a trespasser on his ranch&quot;</em>) or <strong>leave it completely blank</strong> so the Vision AI reads the era, mood, wardrobe, and personality straight from the artwork!                        </li>
+                        <li><strong>&quot;Card Template, Name &amp; Extra Settings&quot; Drawer:</strong>
+                            <ul>
+                                <li>Pick any of the <strong>8 V2 Card Templates</strong> (or your custom template) right before synthesis;</li>
+                                <li>Set a <strong>Name</strong> or leave it blank so the AI invents a fitting name &amp; nickname (like <em>Colton &quot;Colt&quot; Hayward</em>);</li>
+                                <li>Add optional tone/world notes and toggle <strong>&quot;Include Session Story Questionnaire&quot;</strong> ON or OFF depending on whether you want this character woven into your current session world or built standalone!</li>
+                            </ul>
+                        </li>
+                        <li><strong>Zero Image Compression &amp; Instant Handoffs:</strong> tapping <strong>&quot;Create Card from Photo&quot;</strong> synthesizes a complete 1,000+ word V2 profile in your target card language with your untouched original image as the avatar. On the <strong>&quot;READY&quot;</strong> card, jump <strong>&quot;To Blitz&quot;</strong>, <strong>&quot;To Concept Lab&quot;</strong>, or straight <strong>&quot;Open in V2 Editor&quot;</strong>!                        </li>
+                        </ul>
+
+                    </div>
+                </div>
+
+                <nav class="reader-bottom-nav" aria-label="Chapter navigation">
+                    <a href="?ch=4" class="ghost-btn reader-nav-btn" data-open-ch="4" style="text-decoration:none">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        <span>Chapter 04</span>
+                    </a>
+                    <a href="nexus-match-forge-en.html" class="ghost-btn reader-nav-btn" data-back-toc style="text-decoration:none">
+                        <span>Contents</span>
+                    </a>
+                    <a href="?ch=6" class="enter-btn reader-nav-btn" data-open-ch="6" style="text-decoration:none;width:auto">
+                        <span>Chapter 06</span>
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                    </a>
+                </nav>
+            </article>
+
+            <article class="reader-screen" id="screen-ch-6" data-ch-screen="6" hidden>
+                <div class="reader-topbar">
+                    <a href="nexus-match-forge-en.html" class="ghost-btn" data-back-toc style="text-decoration:none">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        <span>All Chapters</span>
+                    </a>
+                    <span class="reader-step-badge">Chapter 06 of 12</span>
+                </div>
+
+                <div class="chapter-drawer reader-card">
+                    <div class="reader-head">
+                        <span class="ch-kicker">Chapter 06 · Visual Lore &amp; Character Details</span>
+                        <h2 class="reader-title">Concept Art Lab: From Candidate to Props, Habits &amp; Living Lore</h2>
+                    </div>
+                    <div class="ch-content">
+                        <h3 class="ch-subhead">Give your character personal belongings, outfits, habits, and late-night routines before their very first chat message!</h3>
+                        <ul>
+                        <li><strong>Step 1 — Concept Lab Editor:</strong> send any hero from Swipes, Gacha, Photo Lab, or SillyTavern to the Concept desk in one tap (or start from scratch for a Character or World!). The Lab inherits their anchor portrait to keep facial features consistent, then lets you choose:
+                            <ul>
+                                <li><strong>&quot;Single Sheet&quot;</strong> — a full multi-angle character/world reference sheet with alternate outfits, expressions, color palette, and signature personal items.</li>
+                                <li><strong>&quot;Photo Series&quot;</strong> — standalone atmospheric slices of life (<code>2–6</code> frames): what's inside their work bag, their 2 AM snack, or their cluttered workbench. Want more later? Tap <strong>&quot;+ Append Concept Art&quot;</strong> to shoot extra frames right onto the same album!</li>
+                            </ul>
+                        </li>
+                        </ul>
+                        <figure class="poster-figure">
+                            <button type="button" class="poster-btn" data-zoom-src="assets/nmf/10_concept_bureau_editor.webp?v=1795898142326" data-zoom-cap="&quot;Concept Art Lab&quot; (Step 1 — Editor): Anchor portrait inheritance, Single Reference Sheet vs. Photo Series (2–6 frames), and &quot;+ Append Concept Art&quot;">
+                                <img src="assets/nmf/10_concept_bureau_editor.webp?v=1795898142326" alt="&quot;Concept Art Lab&quot; (Step 1 — Editor): Anchor portrait inheritance, Single Reference Sheet vs. Photo Series (2–6 frames), and &quot;+ Append Concept Art&quot;" loading="lazy">
+                            </button>
+                            <figcaption class="poster-caption">
+                                <span>&quot;Concept Art Lab&quot; (Step 1 — Editor): Anchor portrait inheritance, Single Reference Sheet vs. Photo Series (2–6 frames), and &quot;+ Append Concept Art&quot;</span>
+                                <button type="button" class="zoom-hint" data-zoom-src="assets/nmf/10_concept_bureau_editor.webp?v=1795898142326" data-zoom-cap="&quot;Concept Art Lab&quot; (Step 1 — Editor): Anchor portrait inheritance, Single Reference Sheet vs. Photo Series (2–6 frames), and &quot;+ Append Concept Art&quot;">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                                    <span>Enlarge</span>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <ul>
+                        <li><strong>Step 2 — Illustrated Dossier Inside Your Collection:</strong> every rendered sheet, frame, and literary caption attaches directly to that hero's dossier in your Collection (with pencil editing on every caption, <strong>&quot;Send to Blitz&quot;</strong>, and <strong>&quot;BUILD V2&quot;</strong>).                        </li>
+                        </ul>
+                        <figure class="poster-figure">
+                            <button type="button" class="poster-btn" data-zoom-src="assets/nmf/11_concept_card_result.webp?v=1795898142326" data-zoom-cap="&quot;Concept Art Lab&quot; (Step 2 — Dossier Result): Attached reference sheets &amp; editable literary captions ready to weave into V2 synthesis without base64 bloat">
+                                <img src="assets/nmf/11_concept_card_result.webp?v=1795898142326" alt="&quot;Concept Art Lab&quot; (Step 2 — Dossier Result): Attached reference sheets &amp; editable literary captions ready to weave into V2 synthesis without base64 bloat" loading="lazy">
+                            </button>
+                            <figcaption class="poster-caption">
+                                <span>&quot;Concept Art Lab&quot; (Step 2 — Dossier Result): Attached reference sheets &amp; editable literary captions ready to weave into V2 synthesis without base64 bloat</span>
+                                <button type="button" class="zoom-hint" data-zoom-src="assets/nmf/11_concept_card_result.webp?v=1795898142326" data-zoom-cap="&quot;Concept Art Lab&quot; (Step 2 — Dossier Result): Attached reference sheets &amp; editable literary captions ready to weave into V2 synthesis without base64 bloat">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                                    <span>Enlarge</span>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <ul>
+                        <li><strong>Token-Smart AI Synthesis (Zero Heavy Base64 Bloat):</strong> when you tap <strong>&quot;BUILD V2&quot;</strong> from a Concept album, NexusMatch Forge <strong>NEVER dumps heavy base64 PNGs or raw artist tag strings into your text LLM!</strong> Instead, it sends <strong>only the clean literary captions and item stories</strong> under each sheet/frame (editable via the pencil button), weaving every personal detail (spicy street tacos, pawned wrench, battered graph-paper notebook, yellow hazard tape across a shared desk) organically into the appropriate sections of your V2 card — keeping context light while your character remembers every prop in roleplay!                        </li>
+                        </ul>
+
+                    </div>
+                </div>
+
+                <nav class="reader-bottom-nav" aria-label="Chapter navigation">
+                    <a href="?ch=5" class="ghost-btn reader-nav-btn" data-open-ch="5" style="text-decoration:none">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        <span>Chapter 05</span>
+                    </a>
+                    <a href="nexus-match-forge-en.html" class="ghost-btn reader-nav-btn" data-back-toc style="text-decoration:none">
+                        <span>Contents</span>
+                    </a>
+                    <a href="?ch=7" class="enter-btn reader-nav-btn" data-open-ch="7" style="text-decoration:none;width:auto">
+                        <span>Chapter 07</span>
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                    </a>
+                </nav>
+            </article>
+
+            <article class="reader-screen" id="screen-ch-7" data-ch-screen="7" hidden>
+                <div class="reader-topbar">
+                    <a href="nexus-match-forge-en.html" class="ghost-btn" data-back-toc style="text-decoration:none">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        <span>All Chapters</span>
+                    </a>
+                    <span class="reader-step-badge">Chapter 07 of 12</span>
+                </div>
+
+                <div class="chapter-drawer reader-card">
+                    <div class="reader-head">
+                        <span class="ch-kicker">Chapter 07 · Six Shelves of Your Session</span>
+                        <h2 class="reader-title">Unified &quot;Collection&quot; &amp; Card Vault: Six Tidy Shelves</h2>
+                    </div>
+                    <div class="ch-content">
+                        <h3 class="ch-subhead">Where do all your swiped matches, gacha pulls, concept albums, and finished V2 cards live?</h3>
+                        <figure class="poster-figure">
+                            <button type="button" class="poster-btn" data-zoom-src="assets/nmf/15_collection_vault_overview.webp?v=1795898142326" data-zoom-cap="&quot;Collection&quot; 6-tab archive: Matches · Gacha · Concept Arts · From Photo · Passed · and the internal V2 &quot;Vault&quot; safe">
+                                <img src="assets/nmf/15_collection_vault_overview.webp?v=1795898142326" alt="&quot;Collection&quot; 6-tab archive: Matches · Gacha · Concept Arts · From Photo · Passed · and the internal V2 &quot;Vault&quot; safe" loading="lazy">
+                            </button>
+                            <figcaption class="poster-caption">
+                                <span>&quot;Collection&quot; 6-tab archive: Matches · Gacha · Concept Arts · From Photo · Passed · and the internal V2 &quot;Vault&quot; safe</span>
+                                <button type="button" class="zoom-hint" data-zoom-src="assets/nmf/15_collection_vault_overview.webp?v=1795898142326" data-zoom-cap="&quot;Collection&quot; 6-tab archive: Matches · Gacha · Concept Arts · From Photo · Passed · and the internal V2 &quot;Vault&quot; safe">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                                    <span>Enlarge</span>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <p>Tap <strong>&quot;Collection&quot;</strong> in the bottom navigation bar (with a live badge counter) to open a clean six-tab archive where clearing a Studio desk never deletes your saved finds:</p>
+                        <ul>
+                        <li><strong>1. &quot;Matches&quot;</strong> — everyone you swiped right on, with <em>&quot;With Art&quot;</em> filter, search, sorting, full dossier popup, pencil quick-edit, <strong>&quot;Send to Blitz&quot;</strong>, and one-tap <strong>&quot;BUILD&quot;</strong>.                        </li>
+                        <li><strong>2. &quot;Gacha&quot;</strong> — all <code>1★–5★</code> summons and Altar-born heirs with star filters (<code>5★</code>, <code>4+★</code>, <code>Fusion</code>, <code>With Art</code>), direct entry to the <strong>Soul Fusion Altar</strong>, duplicate sacrifice for <code>+1..+5</code> bonus Wishes, and <strong>&quot;BUILD&quot;</strong>.                        </li>
+                        <li><strong>3. &quot;Concept Arts&quot;</strong> — gallery of all your Concept Lab albums showing frame badges (<em>&quot;Sheet + 3 frames&quot;</em>) and origin tags (<em>&quot;Match&quot;</em>, <em>&quot;Gacha 5★&quot;</em>, <em>&quot;From Photo&quot;</em>), ready to reopen, edit, or <strong>&quot;BUILD&quot;</strong>.                        </li>
+                        <li><strong>4. &quot;From Photo&quot;</strong> — characters created in the Vision Photo Lab with instant <strong>&quot;EDITOR&quot;</strong> and <strong>&quot;To Blitz&quot;</strong> buttons.                        </li>
+                        <li><strong>5. &quot;Passed&quot;</strong> — safety net archive of left-swiped candidates so you can rescue anyone back into Matches in one tap.                        </li>
+                        <li><strong>6. &quot;Vault&quot;</strong> <em>(rightmost tab)</em> — your personal internal safe of <strong>fully finished Character Card V2 files</strong> (text + uncompressed PNG stored in browser <code>IndexedDB</code>): shelve drafts and alternate editions without cluttering SillyTavern's main character list, then push to Tavern or download PNG anytime!                        </li>
+                        </ul>
+
+                    </div>
+                </div>
+
+                <nav class="reader-bottom-nav" aria-label="Chapter navigation">
+                    <a href="?ch=6" class="ghost-btn reader-nav-btn" data-open-ch="6" style="text-decoration:none">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        <span>Chapter 06</span>
+                    </a>
+                    <a href="nexus-match-forge-en.html" class="ghost-btn reader-nav-btn" data-back-toc style="text-decoration:none">
+                        <span>Contents</span>
+                    </a>
+                    <a href="?ch=8" class="enter-btn reader-nav-btn" data-open-ch="8" style="text-decoration:none;width:auto">
+                        <span>Chapter 08</span>
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                    </a>
+                </nav>
+            </article>
+
+            <article class="reader-screen" id="screen-ch-8" data-ch-screen="8" hidden>
+                <div class="reader-topbar">
+                    <a href="nexus-match-forge-en.html" class="ghost-btn" data-back-toc style="text-decoration:none">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        <span>All Chapters</span>
+                    </a>
+                    <span class="reader-step-badge">Chapter 08 of 12</span>
+                </div>
+
+                <div class="chapter-drawer reader-card">
+                    <div class="reader-head">
+                        <span class="ch-kicker">Chapter 08 · Interactive Character Interview</span>
+                        <h2 class="reader-title">Blitz Quiz: Deep Psychology &amp; Secrets in Two Minutes</h2>
+                    </div>
+                    <div class="ch-content">
+                        <h3 class="ch-subhead">Flesh out contradictions, hidden secrets, and opening tension in a few taps — zero essay writing required!</h3>
+                        <figure class="poster-figure">
+                            <button type="button" class="poster-btn" data-zoom-src="assets/nmf/12_blitz_mireille_banner.webp?v=1795898142326" data-zoom-cap="&quot;Blitz Quiz&quot;: Context core switcher (Story / Gacha / No Intake), target hero selector, 5–20 AI multiple-choice checkboxes, custom notes, Skip &amp; Another">
+                                <img src="assets/nmf/12_blitz_mireille_banner.webp?v=1795898142326" alt="&quot;Blitz Quiz&quot;: Context core switcher (Story / Gacha / No Intake), target hero selector, 5–20 AI multiple-choice checkboxes, custom notes, Skip &amp; Another" loading="lazy">
+                            </button>
+                            <figcaption class="poster-caption">
+                                <span>&quot;Blitz Quiz&quot;: Context core switcher (Story / Gacha / No Intake), target hero selector, 5–20 AI multiple-choice checkboxes, custom notes, Skip &amp; Another</span>
+                                <button type="button" class="zoom-hint" data-zoom-src="assets/nmf/12_blitz_mireille_banner.webp?v=1795898142326" data-zoom-cap="&quot;Blitz Quiz&quot;: Context core switcher (Story / Gacha / No Intake), target hero selector, 5–20 AI multiple-choice checkboxes, custom notes, Skip &amp; Another">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                                    <span>Enlarge</span>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <ul>
+                        <li><strong>4 Clean, Mutually Exclusive Context Cores:</strong> pick <strong><code>Story Questionnaire</code></strong>, <strong><code>Gacha Questionnaire</code></strong>, <strong><code>No Intake</code> (Blank Slate from Scratch)</strong>, or select <strong>any specific hero from your Collection</strong> (even out of 40+ saved candidates!) so the AI asks laser-focused questions about <em>that</em> character by name without repeating already established facts.                        </li>
+                        <li>*<em>Out of ideas? Just type </em>&quot;Surprise me / Invent questions yourself&quot;<em>:<strong> the AI generates </strong>5 to 20 sharp, non-generic questions</em>* with ready-made multiple-choice options.                        </li>
+                        <li><strong>Checkboxes + Custom Notes + Single-Question Reroll:</strong>
+                            <ul>
+                                <li>Tap one or multiple checkboxes per question without typing a word;</li>
+                                <li>Or type your own twist right underneath (standalone or combined with checked boxes!);</li>
+                                <li>Don't vibe with one specific question? Tap <strong>&quot;Skip&quot;</strong> or replace <em>just that question</em> via <strong>&quot;Another&quot;</strong> without resetting your quiz!</li>
+                            </ul>
+                        </li>
+                        </ul>
+
+                    </div>
+                </div>
+
+                <nav class="reader-bottom-nav" aria-label="Chapter navigation">
+                    <a href="?ch=7" class="ghost-btn reader-nav-btn" data-open-ch="7" style="text-decoration:none">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        <span>Chapter 07</span>
+                    </a>
+                    <a href="nexus-match-forge-en.html" class="ghost-btn reader-nav-btn" data-back-toc style="text-decoration:none">
+                        <span>Contents</span>
+                    </a>
+                    <a href="?ch=9" class="enter-btn reader-nav-btn" data-open-ch="9" style="text-decoration:none;width:auto">
+                        <span>Chapter 09</span>
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                    </a>
+                </nav>
+            </article>
+
+            <article class="reader-screen" id="screen-ch-9" data-ch-screen="9" hidden>
+                <div class="reader-topbar">
+                    <a href="nexus-match-forge-en.html" class="ghost-btn" data-back-toc style="text-decoration:none">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        <span>All Chapters</span>
+                    </a>
+                    <span class="reader-step-badge">Chapter 09 of 12</span>
+                </div>
+
+                <div class="chapter-drawer reader-card">
+                    <div class="reader-head">
+                        <span class="ch-kicker">Chapter 09 · Four Workshops Under One Roof</span>
+                        <h2 class="reader-title">&quot;Idea &amp; AU&quot; Room: Four Workshops in One Window</h2>
+                    </div>
+                    <div class="ch-content">
+                        <h3 class="ch-subhead">Sculpt a card from two lines of text, adapt any Tavern bot to a new universe, write 100% manually at 0 tokens, or open existing bots for editing!</h3>
+                        <figure class="poster-figure">
+                            <button type="button" class="poster-btn" data-zoom-src="assets/nmf/20_create_4_modes_sculptor_banner.webp?v=1795898142326" data-zoom-cap="&quot;Idea &amp; AU&quot; room — 4 Workshops side by side: (1) Create with AI, (2) Transfer AU with Greeting Sculptor, (3) Create Manually (0 tokens), (4) Edit Tavern Char">
+                                <img src="assets/nmf/20_create_4_modes_sculptor_banner.webp?v=1795898142326" alt="&quot;Idea &amp; AU&quot; room — 4 Workshops side by side: (1) Create with AI, (2) Transfer AU with Greeting Sculptor, (3) Create Manually (0 tokens), (4) Edit Tavern Char" loading="lazy">
+                            </button>
+                            <figcaption class="poster-caption">
+                                <span>&quot;Idea &amp; AU&quot; room — 4 Workshops side by side: (1) Create with AI, (2) Transfer AU with Greeting Sculptor, (3) Create Manually (0 tokens), (4) Edit Tavern Char</span>
+                                <button type="button" class="zoom-hint" data-zoom-src="assets/nmf/20_create_4_modes_sculptor_banner.webp?v=1795898142326" data-zoom-cap="&quot;Idea &amp; AU&quot; room — 4 Workshops side by side: (1) Create with AI, (2) Transfer AU with Greeting Sculptor, (3) Create Manually (0 tokens), (4) Edit Tavern Char">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                                    <span>Enlarge</span>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <p>Inside <strong><code>Idea &amp; AU</code></strong>, four distinct workshops sit side by side:</p>
+                        <ul>
+                        <li><strong>1. &quot;Create with AI&quot; (Free-Form Idea):</strong>
+                            <ul>
+                                <li><strong><code>Idea + Questionnaire</code></strong> enriches a short two-word prompt (<em>&quot;Sunny Maldives rival&quot;</em>) with your Session Story Questionnaire settings;</li>
+                                <li><strong><code>Idea Only</code></strong> disconnects all questionnaires and builds 100% strictly from your prompt in any of the <strong>8 built-in or custom V2 templates</strong>.</li>
+                            </ul>
+                        </li>
+                        <li><strong>2. &quot;Transfer AU&quot; (Multiverse Adaptation Hub):</strong>
+                            <ul>
+                                <li><strong>&quot;Source Card from Tavern&quot;</strong> dropdown (with <strong>&quot;Refresh&quot;</strong>) lists every character installed in your SillyTavern (fully supporting <code>lazyLoadCharacters</code>);</li>
+                                <li><strong>Toggle &quot;Inherit source character's linked Lorebook&quot;</strong> lets you keep or detach old lorebooks in one tap;</li>
+                                <li>Set <strong>&quot;New Universe / Era&quot;</strong> and <strong>&quot;Encounter Mood&quot;</strong>, open the advanced drawer to choose <strong>Adaptation Mode</strong> (adapt all world realities while preserving the original author's section layout vs. full rebuild into a new template), configure the <strong>Greeting Sculptor</strong> (craft multiple opening scenes &amp; alt greetings!), and run a <strong>3–12 question guided AU Quiz</strong>.</li>
+                            </ul>
+                        </li>
+                        <li><strong>3. &quot;Create Manually&quot; (0 Tokens!):</strong> opens a clean <strong>&quot;Manual&quot;</strong> slot in the V2 Editor to write fields by hand, attach artwork, and export with zero AI calls.                        </li>
+                        <li><strong>4. &quot;Edit Tavern Char&quot;:</strong> loads any installed SillyTavern character into the V2 Editor for manual tweaks, one-click <strong>AI Translate</strong>, soft AI rewrites, or portrait updates.                        </li>
+                        </ul>
+
+                    </div>
+                </div>
+
+                <nav class="reader-bottom-nav" aria-label="Chapter navigation">
+                    <a href="?ch=8" class="ghost-btn reader-nav-btn" data-open-ch="8" style="text-decoration:none">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        <span>Chapter 08</span>
+                    </a>
+                    <a href="nexus-match-forge-en.html" class="ghost-btn reader-nav-btn" data-back-toc style="text-decoration:none">
+                        <span>Contents</span>
+                    </a>
+                    <a href="?ch=10" class="enter-btn reader-nav-btn" data-open-ch="10" style="text-decoration:none;width:auto">
+                        <span>Chapter 10</span>
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                    </a>
+                </nav>
+            </article>
+
+            <article class="reader-screen" id="screen-ch-10" data-ch-screen="10" hidden>
+                <div class="reader-topbar">
+                    <a href="nexus-match-forge-en.html" class="ghost-btn" data-back-toc style="text-decoration:none">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        <span>All Chapters</span>
+                    </a>
+                    <span class="reader-step-badge">Chapter 10 of 12</span>
+                </div>
+
+                <div class="chapter-drawer reader-card">
+                    <div class="reader-head">
+                        <span class="ch-kicker">Chapter 10 · Live AU Porting Walkthrough</span>
+                        <h2 class="reader-title">Live AU Experiment: Adapting Default Forest Seraphina into Magic-Free Cyberpunk</h2>
+                    </div>
+                    <div class="ch-content">
+                        <h3 class="ch-subhead">Putting &quot;Transfer AU&quot; to the test on SillyTavern's classic default fantasy healer, Seraphina!</h3>
+                        <figure class="poster-figure">
+                            <button type="button" class="poster-btn" data-zoom-src="assets/nmf/17_idea_and_au_workflow.webp?v=1795898142326" data-zoom-cap="Live &quot;Transfer AU&quot; Experiment: Selecting default fantasy Seraphina -&gt; &quot;Cyberpunk without Magic&quot; -&gt; 5 guided AI adaptation questions (hydroponic dome, neuro-wristbands, holographic sash)">
+                                <img src="assets/nmf/17_idea_and_au_workflow.webp?v=1795898142326" alt="Live &quot;Transfer AU&quot; Experiment: Selecting default fantasy Seraphina -&gt; &quot;Cyberpunk without Magic&quot; -&gt; 5 guided AI adaptation questions (hydroponic dome, neuro-wristbands, holographic sash)" loading="lazy">
+                            </button>
+                            <figcaption class="poster-caption">
+                                <span>Live &quot;Transfer AU&quot; Experiment: Selecting default fantasy Seraphina -&gt; &quot;Cyberpunk without Magic&quot; -&gt; 5 guided AI adaptation questions (hydroponic dome, neuro-wristbands, holographic sash)</span>
+                                <button type="button" class="zoom-hint" data-zoom-src="assets/nmf/17_idea_and_au_workflow.webp?v=1795898142326" data-zoom-cap="Live &quot;Transfer AU&quot; Experiment: Selecting default fantasy Seraphina -&gt; &quot;Cyberpunk without Magic&quot; -&gt; 5 guided AI adaptation questions (hydroponic dome, neuro-wristbands, holographic sash)">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                                    <span>Enlarge</span>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <p>We selected default <strong>Seraphina</strong>, set the new era to <em><strong>&quot;Cyberpunk without Magic&quot;</strong></em>, and tapped <strong>&quot;AU Transfer Questions (5 Qs.)&quot;</strong> — the AI broke down her original forest lore and proposed multiple-choice adaptations: Eldoria's enchanted woods became a <strong>quiet rooftop hydroponic conservatory</strong>, healing magic and glowing vines became <strong>neuro-diagnostic wristbands and rehabilitating rare live birds</strong>, and under wardrobe we added our own custom note: <em>&quot;Give her a holographic sash without clinical med-tech aesthetics&quot;</em>!</p>
+                        <figure class="poster-figure">
+                            <button type="button" class="poster-btn" data-zoom-src="assets/nmf/18_au_seraphina_cyberpunk_banner.webp?v=1795898142326" data-zoom-cap="Live AU Result in V2 Editor: Newly rendered Cyberpunk Seraphina portrait + &quot;Save to Tavern (New)&quot; keeping original fantasy Seraphina and her old chats 100% untouched">
+                                <img src="assets/nmf/18_au_seraphina_cyberpunk_banner.webp?v=1795898142326" alt="Live AU Result in V2 Editor: Newly rendered Cyberpunk Seraphina portrait + &quot;Save to Tavern (New)&quot; keeping original fantasy Seraphina and her old chats 100% untouched" loading="lazy">
+                            </button>
+                            <figcaption class="poster-caption">
+                                <span>Live AU Result in V2 Editor: Newly rendered Cyberpunk Seraphina portrait + &quot;Save to Tavern (New)&quot; keeping original fantasy Seraphina and her old chats 100% untouched</span>
+                                <button type="button" class="zoom-hint" data-zoom-src="assets/nmf/18_au_seraphina_cyberpunk_banner.webp?v=1795898142326" data-zoom-cap="Live AU Result in V2 Editor: Newly rendered Cyberpunk Seraphina portrait + &quot;Save to Tavern (New)&quot; keeping original fantasy Seraphina and her old chats 100% untouched">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                                    <span>Enlarge</span>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <h3 class="ch-subhead">Three Key Answers on Naming, Cover Art &amp; 100% Chat History Safety:</h3>
+                        <ul>
+                        <li><strong>1. Why keeping the same name (<code>Seraphina</code>) is completely safe and natural:</strong> the magic of AU is meeting the <em>same</em> beloved character in another world! Internally, SillyTavern gives every card its own unique filename and isolated chat folder, so two <em>Seraphinas</em> coexist with zero conflict (and you can append <em>&quot;Seraphina · Cyberpunk&quot;</em> right in the Editor header anytime).                        </li>
+                        <li><strong>2. Why the donor's original portrait carries over first, while the new AU portrait renders in the Editor:</strong> designed intentionally to protect your image quota and respect artists' covers! NexusMatch Forge never burns image credits uninvited or leaves blank covers for text-only users. Instead, the Editor pre-loads a fresh English visual prompt tailored to the new AU era (already including our holographic sash and bird!) so you can render a brand-new AU cover in one tap!                        </li>
+                        <li><strong>3. How the AI scans the donor card &amp; why your old chats are 100% safe:</strong> the source bot is read <strong>strictly read-only</strong> — neither its PNG file nor your existing fantasy chats are ever touched. Donor text is wrapped inside a <strong>&quot;quarantine envelope&quot;</strong> that extracts personality, speech cadence, and layout while stripping foreign system prompts/trackers, and <strong>&quot;Save to Tavern (New)&quot;</strong> creates a brand-new standalone character!                        </li>
+                        </ul>
+
+                    </div>
+                </div>
+
+                <nav class="reader-bottom-nav" aria-label="Chapter navigation">
+                    <a href="?ch=9" class="ghost-btn reader-nav-btn" data-open-ch="9" style="text-decoration:none">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        <span>Chapter 09</span>
+                    </a>
+                    <a href="nexus-match-forge-en.html" class="ghost-btn reader-nav-btn" data-back-toc style="text-decoration:none">
+                        <span>Contents</span>
+                    </a>
+                    <a href="?ch=11" class="enter-btn reader-nav-btn" data-open-ch="11" style="text-decoration:none;width:auto">
+                        <span>Chapter 11</span>
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                    </a>
+                </nav>
+            </article>
+
+            <article class="reader-screen" id="screen-ch-11" data-ch-screen="11" hidden>
+                <div class="reader-topbar">
+                    <a href="nexus-match-forge-en.html" class="ghost-btn" data-back-toc style="text-decoration:none">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        <span>All Chapters</span>
+                    </a>
+                    <span class="reader-step-badge">Chapter 11 of 12</span>
+                </div>
+
+                <div class="chapter-drawer reader-card">
+                    <div class="reader-head">
+                        <span class="ch-kicker">Chapter 11 · Final Harbor of Every Route</span>
+                        <h2 class="reader-title">Character Card V2 Editor: Final Harbor of Every Route &amp; Every Button</h2>
+                    </div>
+                    <div class="ch-content">
+                        <h3 class="ch-subhead">Whether you started in Swipes, Gacha, Photo Lab, Concept Lab, Blitz, AU Transfer, or Manual mode — every path lands smoothly in the V2 Editor!</h3>
+                        <figure class="poster-figure">
+                            <button type="button" class="poster-btn" data-zoom-src="assets/nmf/19_editor_v2_overview.webp?v=1795898142326" data-zoom-cap="&quot;Editor&quot; (Character Card V2): 7 independent memory slots at top, token counter, Photo/Crop/AI Translate, Refine Visual Prompt &amp; Art, 8 V2 sections, Soft AI Edit with Undo, and Tavern Save/Export bar">
+                                <img src="assets/nmf/19_editor_v2_overview.webp?v=1795898142326" alt="&quot;Editor&quot; (Character Card V2): 7 independent memory slots at top, token counter, Photo/Crop/AI Translate, Refine Visual Prompt &amp; Art, 8 V2 sections, Soft AI Edit with Undo, and Tavern Save/Export bar" loading="lazy">
+                            </button>
+                            <figcaption class="poster-caption">
+                                <span>&quot;Editor&quot; (Character Card V2): 7 independent memory slots at top, token counter, Photo/Crop/AI Translate, Refine Visual Prompt &amp; Art, 8 V2 sections, Soft AI Edit with Undo, and Tavern Save/Export bar</span>
+                                <button type="button" class="zoom-hint" data-zoom-src="assets/nmf/19_editor_v2_overview.webp?v=1795898142326" data-zoom-cap="&quot;Editor&quot; (Character Card V2): 7 independent memory slots at top, token counter, Photo/Crop/AI Translate, Refine Visual Prompt &amp; Art, 8 V2 sections, Soft AI Edit with Undo, and Tavern Save/Export bar">
+                                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><circle cx="11" cy="11" r="7"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                                    <span>Enlarge</span>
+                                </button>
+                            </figcaption>
+                        </figure>
+                        <h3 class="ch-subhead">1. Seven Independent Memory Slots at the Top (<code>Swipes · Gacha · Blitz · Photo · Concept · Generator · Manual</code>):</h3>
+                        <ul>
+                        <li>Every workflow has <strong>its own dedicated Editor slot</strong> (a subtle indicator dot lights up whenever a slot holds a card). Build a cowboy from a photo, adapt Cyberpunk Seraphina in <code>Generator</code>, then pull a <code>5★</code> legend in <code>Gacha</code> — <strong>no card ever overwrites another!</strong>                        </li>
+                        <li>Right underneath sit the live <strong>word &amp; estimated token counter (<code>~TOK.</code>)</strong>, <strong>&quot;Open from Tavern&quot;</strong> (loads any existing SillyTavern bot into the current slot), and <strong>&quot;Clear / Reset&quot;</strong>.                        </li>
+                        </ul>
+                        <h3 class="ch-subhead">2. Cover Art, Title, Non-Destructive Cropper, AI Translate &amp; One-Tap Art Refinement:</h3>
+                        <ul>
+                        <li><strong>Avatar &amp; Card Name:</strong> displays a clean monogram cover when playing without images, or opens your portrait fullscreen on tap.                        </li>
+                        <li><strong>&quot;Photo&quot; &amp; &quot;Crop&quot;:</strong> attach any image from your phone/PC with zero recompression, and adjust framing via <strong>&quot;Crop&quot;</strong> without cutting the original image file.                        </li>
+                        <li><strong>&quot;AI Translate&quot;:</strong> translates an entire V2 card across languages in one click — ideal both for localizing cards into your native language or translating a finished card into crisp <code>English</code> to save context tokens in long roleplays!                        </li>
+                        <li><strong><code>SCENE: ...</code> Visual Prompt Bar &amp; Three Cover Buttons:</strong>
+                            <ul>
+                                <li><strong>&quot;ART&quot;</strong> renders a portrait immediately via <code>SillyImages</code> from the current English prompt;</li>
+                                <li><strong>&quot;Photo = Ref&quot;</strong> <em>(when a cover is present)</em> locks the current portrait as a face/style reference for consistent redraws;</li>
+                                <li><strong>&quot;Refine visual prompt &amp; render Art&quot;</strong> asks your text LLM to re-read your latest edited card text (if you changed their outfit, age, or scars!), updates the English visual prompt, and immediately renders the new portrait!</li>
+                            </ul>
+                        </li>
+                        </ul>
+                        <h3 class="ch-subhead">3. All 8 Standard Character Card V2 Sections (&quot;Expand All / Collapse All&quot; + Fullscreen Textarea):</h3>
+                        <p>Every field is neatly folded with its own word counter for effortless mobile scrolling, plus a corner expand icon for distraction-free fullscreen editing:</p>
+                        <ul>
+                        <li><strong>Description</strong> — main character or world profile structured by your chosen template.                        </li>
+                        <li><strong>First Message</strong> — opening roleplay scene (with quick language &amp; alt controls right inside).                        </li>
+                        <li><strong>Alternate Greetings</strong> — extra starting scenarios or translated openings! Tap <strong>&quot;+ Add Alt&quot;</strong> to write manually or let the AI compose a fresh scene / translation.                        </li>
+                        <li><strong>Personality</strong> &amp; <strong>Scenario</strong> — distilled core traits and encounter setup.                        </li>
+                        <li><strong>Example Dialogue (<code>Mes_Example</code>)</strong> — <code>&lt;START&gt;</code> dialogue samples locking in speech quirks and cadence.                        </li>
+                        <li><strong>Creator Notes &amp; Tags</strong> — human-facing notes (zero chat token cost!), SillyTavern filter tags, and creator signature.                        </li>
+                        <li><strong>Character Lorebook &amp; System Prompt</strong> — inspect/manage embedded <code>character_book</code> entries and card-level system/depth overrides.                        </li>
+                        </ul>
+                        <h3 class="ch-subhead">4. Smart &quot;Regenerate / Fix with AI&quot; Assistant (with Instant Undo Safety):</h3>
+                        <ul>
+                        <li><strong>&quot;1. Soft Surgical Edit (Preserve Integrity)&quot;</strong> — changes <em>only</em> what you ask (<em>&quot;soften their dialogue tone and move the opening to a rainy train platform&quot;</em>), returning the rest of your card word-for-word intact!                        </li>
+                        <li><strong>&quot;2. Full Rewrite (with Instructions)&quot;</strong> — rewrites the card freshly around your new direction.                        </li>
+                        <li>Always includes <strong>&quot;Undo AI Edit&quot;</strong> to restore the previous version in one tap!                        </li>
+                        </ul>
+                        <h3 class="ch-subhead">5. Bottom Save, Non-Destructive Update &amp; Lossless Export Bar:</h3>
+                        <ul>
+                        <li><strong>&quot;SAVE TO TAVERN (NEW)&quot;</strong> — creates a brand-new standalone character in SillyTavern with uncompressed PNG metadata — ready to chat immediately!                        </li>
+                        <li><strong>&quot;Overwrite Original in Tavern&quot;</strong> <em>(for opened/linked Tavern cards)</em> — updates via SillyTavern's native <code>edit-avatar</code> + <code>merge-attributes</code> APIs after showing a <strong>Pre-Overwrite Diff Sheet</strong> and backing up the old PNG + JSON into an <code>IndexedDB</code> <strong>Backup Vault</strong> (with <strong>&quot;Download Backup PNG&quot;</strong>), keeping <code>fav</code>, active <code>chat</code> history, <code>character_book</code>, and third-party <code>data.extensions</code> 100% intact!                        </li>
+                        <li><strong>&quot;To Vault&quot;</strong> — shelves the finished card inside NexusMatch Forge's internal Vault.                        </li>
+                        <li><strong>&quot;PNG&quot;</strong>, <strong>&quot;JSON&quot;</strong> &amp; <strong>&quot;Import&quot;</strong> — lossless <code>.png</code> (<code>chara_card_v2</code>) / <code>.json</code> file export and import.                        </li>
+                        </ul>
+
+                    </div>
+                </div>
+
+                <nav class="reader-bottom-nav" aria-label="Chapter navigation">
+                    <a href="?ch=10" class="ghost-btn reader-nav-btn" data-open-ch="10" style="text-decoration:none">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        <span>Chapter 10</span>
+                    </a>
+                    <a href="nexus-match-forge-en.html" class="ghost-btn reader-nav-btn" data-back-toc style="text-decoration:none">
+                        <span>Contents</span>
+                    </a>
+                    <a href="?ch=12" class="enter-btn reader-nav-btn" data-open-ch="12" style="text-decoration:none;width:auto">
+                        <span>Chapter 12</span>
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                    </a>
+                </nav>
+            </article>
+
+            <article class="reader-screen" id="screen-ch-12" data-ch-screen="12" hidden>
+                <div class="reader-topbar">
+                    <a href="nexus-match-forge-en.html" class="ghost-btn" data-back-toc style="text-decoration:none">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        <span>All Chapters</span>
+                    </a>
+                    <span class="reader-step-badge">Chapter 12 of 12</span>
+                </div>
+
+                <div class="chapter-drawer reader-card">
+                    <div class="reader-head">
+                        <span class="ch-kicker">Chapter 12 · Modular Freedom &amp; Workflows</span>
+                        <h2 class="reader-title">Complete Route Map: Total Creative Freedom &amp; 26 Real Examples</h2>
+                    </div>
+                    <div class="ch-content">
+                        <h3 class="ch-subhead">Golden Rule of NexusMatch Forge: There is NO mandatory pipeline and NO &quot;required&quot; order!</h3>
+                        <p>Every single room in <strong>NexusMatch Forge</strong> is 100% self-contained. You never have to fill out questionnaires or chain multiple modes if you don't want to — <strong>any studio room can take you straight to a finished V2 card in 1 single step!</strong> The <strong>26 workflows below</strong> are <strong>practical examples and inspiration</strong> showing how freely the rooms connect whenever <em>you</em> feel like mixing them:</p>
+                        <h3 class="ch-subhead">1. Instant 1-Step Direct Routes (Zero Questionnaires, Zero Extra Stops &rarr; Straight to V2!):</h3>
+                        <p>Even if your Story Questionnaire is completely blank, every mode runs cleanly out of the box on neutral <code>Plot &amp; Natural Flow</code>:</p>
+                        <ul>
+                        <li><strong>Direct Swipe Radar:</strong> <code>Swipes (&quot;Random Batch&quot; even with empty intake!)</code> &rarr; <code>Tap &quot;Build&quot; right under card</code> &rarr; <code>V2 Editor</code> &rarr; <code>Save to Tavern</code>!                        </li>
+                        <li><strong>Direct Gacha Pull:</strong> <code>Gacha Summon (dice-rolled random tags or blank banner)</code> &rarr; <code>Tap &quot;Build&quot;</code> &rarr; <code>V2 Editor</code> &rarr; <code>Save to Tavern</code>!                        </li>
+                        <li><strong>Direct Picture-to-Bot:</strong> <code>Character from Photo (upload art, even with zero text notes!)</code> &rarr; <code>Create Card from Photo</code> &rarr; <code>V2 Editor</code> &rarr; <code>Save to Tavern</code>!                        </li>
+                        <li><strong>Direct Two-Line Idea:</strong> <code>Idea &amp; AU (&quot;Create with AI: Idea Only&quot;)</code> &rarr; <code>Build V2 Card</code> &rarr; <code>V2 Editor</code> &rarr; <code>Save to Tavern</code>!                        </li>
+                        <li><strong>Direct Checkbox Interview:</strong> <code>Blitz Quiz (&quot;No Intake / Blank Slate&quot; + &quot;Surprise me&quot;)</code> &rarr; <code>Check boxes</code> &rarr; <code>Build V2</code> &rarr; <code>V2 Editor</code>!                        </li>
+                        <li><strong>Direct World/Character Sheet:</strong> <code>Concept Art Lab (from scratch)</code> &rarr; <code>Build V2 Card</code> &rarr; <code>V2 Editor</code>!                        </li>
+                        <li><strong>Pure Manual Sheet (0 Tokens, Zero AI):</strong> <code>Idea &amp; AU (&quot;Create Manually&quot;)</code> &rarr; <code>&quot;Manual&quot; Slot in V2 Editor</code> &rarr; <code>Save to Tavern</code>!                        </li>
+                        </ul>
+                        <h3 class="ch-subhead">2. Questionnaire-Guided Routes (When You Want Specific Genres, Tropes, Story Dynamics, or Tag Formulas):</h3>
+                        <ul>
+                        <li><strong>Tailored Swipes (Heroes, Empty Worlds, or RPGs):</strong> <code>Story Questionnaire (+ Story Dynamic &amp; Stop-List)</code> &rarr; <code>Swipes (Character / World Sandbox / RPG GM)</code> &rarr; <code>Matches</code> &rarr; <code>Build V2</code> &rarr; <code>V2 Editor</code>.                        </li>
+                        <li><strong>Idea Enriched by Session World:</strong> <code>Story Questionnaire</code> &rarr; <code>Create with AI (&quot;Idea + Questionnaire&quot;)</code> &rarr; <code>V2 Editor</code>.                        </li>
+                        <li><strong>Photo Hero Inside Your Session Lore:</strong> <code>Story Questionnaire</code> &rarr; <code>Character from Photo (toggle ON &quot;Include Story Questionnaire&quot;)</code> &rarr; <code>V2 Editor</code>.                        </li>
+                        <li><strong>Guided Session Quiz:</strong> <code>Story Questionnaire</code> &rarr; <code>Blitz Quiz (&quot;Story Questionnaire&quot; core)</code> &rarr; <code>V2 Editor</code>.                        </li>
+                        <li><strong>Custom Gacha Banner:</strong> <code>Gacha Questionnaire (100% isolated from Swipes!) + &quot;+&quot; Tag Prayer</code> &rarr; <code>1★–5★ Summon</code> &rarr; <code>V2 Editor</code>.                        </li>
+                        <li><strong>Gacha Lore Quiz:</strong> <code>Gacha Questionnaire</code> &rarr; <code>Blitz Quiz (&quot;Gacha Questionnaire&quot; core)</code> &rarr; <code>V2 Editor</code>.                        </li>
+                        </ul>
+                        <h3 class="ch-subhead">3. Cross-Room Authorial Combos (Deepening Psychology, Everyday Props, or Soul Alchemy):</h3>
+                        <p>Pass any candidate freely between desks via card buttons or the <code>•••</code> menu in any order:</p>
+                        <ul>
+                        <li><strong>Deepening Psychology After Swipes:</strong> <code>Swipes (live deck ••• or Matches)</code> &rarr; <code>Send to Blitz</code> &rarr; <code>Build V2</code> &rarr; <code>V2 Editor</code>.                        </li>
+                        <li><strong>Props &amp; Outfits After Swipes:</strong> <code>Swipes / Matches</code> &rarr; <code>Send to Concept Lab (Single Sheet or Photo Series)</code> &rarr; <code>Build V2</code> &rarr; <code>V2 Editor</code>.                        </li>
+                        <li><strong>Full Deep-Dive Authorial Cycle (Optional):</strong> <code>Swipes (or Gacha / Photo)</code> &rarr; <code>Concept Art Lab (belongings &amp; habits)</code> &rarr; <code>Send to Blitz (secrets &amp; contradictions)</code> &rarr; <code>V2 Editor</code> <em>(both Concept captions and Blitz answers weave seamlessly into your V2 card!)</em>.                        </li>
+                        <li><strong>Polishing a Gacha Pull:</strong> <code>Gacha 1★–5★</code> &rarr; <code>Send to Blitz</code> <em>or</em> <code>Send to Concept Lab</code> &rarr; <code>V2 Editor</code>.                        </li>
+                        <li><strong>Soul Fusion on the Altar:</strong> <code>Any 2–3 Donor Cards (from Matches, Gacha, Photo Lab, or installed Tavern bots!)</code> &rarr; <code>Soul Fusion Altar</code> &rarr; <em>(optional &quot;Regen&quot;, Blitz, or Concept Lab)</em> &rarr; <code>Build V2</code> &rarr; <code>V2 Editor</code>.                        </li>
+                        <li><strong>Passed Archive Rescue:</strong> <code>Passed Archive (accidental left swipe!)</code> &rarr; <code>Restore to Matches</code> &rarr; <code>Build V2</code> &rarr; <code>V2 Editor</code>.                        </li>
+                        <li><strong>Two-Way Photo &harr; Concept Loop:</strong> <code>Character from Photo</code> &rarr; <code>Blitz / Concept Lab</code> &rarr; <code>V2 Editor</code>, OR <code>Concept Art Lab</code> &rarr; <code>&quot;Use Photo from Concept Lab&quot; inside Photo Lab</code> &rarr; <code>V2 Editor</code>!                        </li>
+                        </ul>
+                        <h3 class="ch-subhead">4. 100% Text-Only Routes WITHOUT Gacha &amp; WITHOUT Image Generation (Zero Artist Quota Used):</h3>
+                        <ul>
+                        <li><strong>Any Text Workflow + Downloaded Art:</strong> <code>Swipes (with Auto-Art OFF) / Blitz / Idea Only</code> &rarr; <code>V2 Editor</code> &rarr; attach any saved picture via <strong>&quot;Photo&quot;</strong> &amp; frame via <strong>&quot;Crop&quot;</strong> with zero compression &rarr; <code>Save to Tavern</code> <em>(while an English <code>image_prompt</code> is still quietly stored inside the card for the future!)</em>.                        </li>
+                        <li><strong>Artwork + Text-Only LLM (No Vision Needed):</strong> <code>Character from Photo (attach image + jot 1–2 lines in notes)</code> &rarr; your text LLM writes the full V2 card from your notes while embedding your uncompressed image as the cover &rarr; <code>V2 Editor</code>!                        </li>
+                        </ul>
+                        <h3 class="ch-subhead">5. All 5 Routes for EXISTING Bots Already Installed in Your SillyTavern (Zero Heavy Image Payloads Sent to Text AI):</h3>
+                        <ul>
+                        <li><strong>Route A — Clone Any Bot's Formatting Skeleton:</strong> <code>Existing Tavern Bot (or PNG/JSON)</code> &rarr; <code>&quot;Extract Template from Char (AI)&quot; in Profile</code> &rarr; strips donor lore and saves a reusable blank section template!                        </li>
+                        <li><strong>Route B — Multiverse AU Transfer:</strong> <code>Existing Tavern Bot</code> &rarr; <code>Transfer AU (+ 3–12 Qs Quiz + Greeting Sculptor)</code> &rarr; <code>V2 Editor</code> &rarr; <code>Save to Tavern (New)</code> <em>(original bot &amp; all old chats stay 100% untouched!)</em>.                        </li>
+                        <li><strong>Route C — Safe AI Translation &amp; Surgical Restoration:</strong> <code>Edit Tavern Char / &quot;Open from Tavern&quot; in Editor</code> &rarr; <code>AI Translate</code> <em>or</em> <code>Soft Surgical Edit (with Undo)</code> &rarr; <code>Overwrite Original in Tavern</code> <em>(with Pre-Overwrite Diff check, automatic Backup PNG Vault, and preserved chat bindings!)</em>.                        </li>
+                        <li><strong>Route D — Soul Fusion Donor:</strong> <code>2–3 Favorite Tavern Bots</code> &rarr; <code>Soul Fusion Altar</code> &rarr; brand-new original character &rarr; <code>V2 Editor</code>!                        </li>
+                        <li><strong>Route E — Visual Reference Sheet for an Existing Bot:</strong> <code>Existing Tavern Bot</code> &rarr; <code>Concept Art Lab</code> &rarr; download reference PNGs or update in <code>V2 Editor</code>!                        </li>
+                        <li><strong>How Token Hygiene Protects Your Quota:</strong> NexusMatch Forge never sends multi-megabyte PNG base64 strings into your text LLM — text models receive only sanitized text inside a quarantine envelope, while uncompressed portraits stay in local <code>IndexedDB</code> and go solely to <code>SillyImages</code> when you explicitly request an image render!                        </li>
+                        </ul>
+
+                    </div>
+                </div>
+
+                <nav class="reader-bottom-nav" aria-label="Chapter navigation">
+                    <a href="?ch=11" class="ghost-btn reader-nav-btn" data-open-ch="11" style="text-decoration:none">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        <span>Chapter 11</span>
+                    </a>
+                    <a href="nexus-match-forge-en.html" class="ghost-btn reader-nav-btn" data-back-toc style="text-decoration:none">
+                        <span>Contents</span>
+                    </a>
+                    <a href="?ch=credits" class="enter-btn reader-nav-btn" data-open-ch="credits" style="text-decoration:none;width:auto">
+                        <span>Setup &amp; Credits</span>
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                    </a>
+                </nav>
+            </article>
+
+            <article class="reader-screen" id="screen-ch-credits" data-ch-screen="credits" hidden>
+                <div class="reader-topbar">
+                    <a href="nexus-match-forge-en.html" class="ghost-btn" data-back-toc style="text-decoration:none">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        <span>All Chapters</span>
+                    </a>
+                    <span class="reader-step-badge">Final Section</span>
+                </div>
+
+                <div class="chapter-drawer reader-card">
+                    <div class="reader-head">
+                        <span class="ch-kicker">Setup · Public Beta v1 · Community Credits</span>
+                        <h2 class="reader-title">SillyTavern Installation, Public Beta v1 Status &amp; Community Credits</h2>
+                    </div>
+                    <div class="ch-content">
+                        <h3 class="ch-subhead">30-Second Installation in SillyTavern (<code>&gt;= 1.19.0</code>):</h3>
+                        <ul>
+                        <li>Open <strong>SillyTavern</strong> &rarr; <strong>Extensions</strong> tab &rarr; <strong>Install extension</strong>.                        </li>
+                        <li>Paste the repository URL: <code>https://github.com/Gerodot535/st-nexus-match-forge</code>                        </li>
+                        <li>Reload the browser page — <strong>NexusMatch Forge</strong> appears in the <strong>Character Management</strong> top bar and the <strong>Extensions</strong> menu!                        </li>
+                        <li><strong>GitHub Repository:</strong> <a href="https://github.com/Gerodot535/st-nexus-match-forge" target="_blank" rel="noopener">github.com/Gerodot535/st-nexus-match-forge</a>                        </li>
+                        <li><strong>Author's Showcase Site:</strong> <a href="https://gerodot535.github.io/" target="_blank" rel="noopener">gerodot535.github.io</a>                        </li>
+                        <li><strong>Author's Telegram Channel (News, Updates &amp; Feedback):</strong> <a href="https://t.me/AIdegenerate1" target="_blank" rel="noopener">t.me/AIdegenerate1</a>                        </li>
+                        </ul>
+                        <h3 class="ch-subhead">Why This Initial Release Is Labeled <code>Public Beta v1</code> (<code>v1.0.0-beta.1</code>):</h3>
+                        <p><code>NexusMatch Forge</code> brings together 12 AI generators, 27 Chat Completion sources, 9+ image backends, 8 editable templates, and dozens of user-configurable variables under one roof. A solo developer physically cannot test every single provider, proxy, and setting combination alone in the wild — so this first public release ships honestly as <strong>Public Beta v1</strong>. If you spot an edge-case bug or rough spot, please share it via GitHub Issues or Telegram so it can be fixed swiftly!</p>
+                        <h3 class="ch-subhead">Credits &amp; Warm Community Shout-Outs:</h3>
+                        <p><strong>NexusMatch Forge</strong> is written entirely from scratch on an original architecture, with warm gratitude and respect to fellow SillyTavern creators:</p>
+                        <ul>
+                        <li><strong>External Image Generation Engine:</strong> <a href="https://github.com/0xl0cal/sillyimages" target="_blank" rel="noopener">SillyImages (<code>0xl0cal/sillyimages</code>)</a> by <strong>local &amp; astera</strong> — the standalone image generation extension whose profiles, style presets, and reference libraries our Art Studio integrates with cleanly without copying API keys.                        </li>
+                        <li><strong>Parallel-World (AU) &amp; UI Inspiration:</strong> <a href="https://github.com/mangkoodkung/another-universe-en" target="_blank" rel="noopener">Another Universe</a> by <strong>POPUKO (<code>majesty.pop</code>)</strong> and its Russian fork <a href="https://github.com/Shino4ka/another-shinoverse" target="_blank" rel="noopener">another-shinoverse</a> by <strong>Shino (<code>Shino4ka</code>, <a href="https://shino4ka.github.io/nai-atelier/" target="_blank" rel="noopener">Atelier</a>)</strong> — for the poetic idea of reimagining beloved characters across alternate worlds and clean UI presentation as an early point of inspiration <em>(while NexusMatch Forge's UI and AU Transfer are built from scratch and work differently, synthesizing standalone Character Card V2 files with a multi-greeting Sculptor)</em>.                        </li>
+                        <li><strong>Fellow Character Card Pioneers in SillyTavern:</strong> <a href="https://github.com/bmen25124/SillyTavern-Character-Creator" target="_blank" rel="noopener">SillyTavern-Character-Creator</a> by <strong>bmen25124</strong> and <a href="https://github.com/MMKAVERAPPA/SillyTavern-CharCardStudio" target="_blank" rel="noopener">SillyTavern-CharCardStudio</a> by <strong>MMKAVERAPPA</strong> — with respect to earlier LLM-assisted card creation tools in the ecosystem.                        </li>
+                        <li><strong>Mini Shout-Out for Cozy Gacha Roleplay Vibes:</strong> the Lorebook-based gacha bot by <strong>Mooni</strong> (<a href="https://t.me/c/2273797548/43" target="_blank" rel="noopener">author channel post</a>) — a friendly nod to summoning excitement <em>(while NexusMatch Forge's Astral Gacha &amp; Soul Fusion Altar operate completely differently: with zero pre-written Lorebook roster, procedurally forging brand-new original Character Card V2 files from scratch on every summon)</em>.                        </li>
+                        </ul>
+
+                    </div>
+                </div>
+
+                <nav class="reader-bottom-nav" aria-label="Chapter navigation">
+                    <a href="?ch=12" class="ghost-btn reader-nav-btn" data-open-ch="12" style="text-decoration:none">
+                        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+                        <span>Chapter 12</span>
+                    </a>
+                    <a href="nexus-match-forge-en.html" class="ghost-btn reader-nav-btn" data-back-toc style="text-decoration:none">
+                        <span>Contents</span>
+                    </a>
+                    <span></span>
+                </nav>
+            </article>
+
+            </div>
+        </main>
+
+        <footer class="site-footer">
+            <span>Gerodot535 · Velvet Sanctuary · NexusMatch Forge [Public Beta v1] Guide</span>
+        </footer>
+    </div>
+
+    <div class="nmf-lightbox" id="nmfLightbox" hidden role="dialog" aria-modal="true" aria-label="Poster preview">
+        <div class="nmf-lightbox-bar">
+            <span id="nmfLightboxCap"></span>
+            <button type="button" class="nmf-lightbox-close" id="nmfLightboxClose">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" aria-hidden="true">
+                    <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+                </svg>
+                <span>Close</span>
+            </button>
+        </div>
+        <img id="nmfLightboxImg" src="" alt="">
+    </div>
+
+    <script src="nmf-guide.js?v=1795898142326"></script>
+</body>
+</html>
