@@ -18,10 +18,11 @@ const SITE_UI = {
         ghAuthorBtn: 'GitHub Gerodot535',
         openGuideBtn: 'Открыть путеводитель',
         dlGuidePdfBtn: 'Скачать PDF-гид (RU)',
-        ghBetaBtn: 'GitHub (Public Beta v1)',
+        ghBetaBtn: 'GitHub (Public Beta v2)',
         dlPresetBtn: 'Скачать CANDY CRUSH! REBUILD (.json)',
         jumpRegexBtn: 'Отдельные файлы регексов',
         presetNotesSummary: 'Памятка по установке и настройке',
+        dlPatchBtn: 'Скачать gemini4_patch_final.sh',
         dlFullPackBtn: 'Скачать весь набор (5 в 1)',
         singleFilesSummary: (n) => `Поштучные файлы набора (${n} скриптов)`,
         viewBtn: 'Вид',
@@ -50,10 +51,11 @@ const SITE_UI = {
         ghAuthorBtn: 'GitHub Gerodot535',
         openGuideBtn: 'Open Interactive Guide (EN)',
         dlGuidePdfBtn: 'Download PDF Guide (EN)',
-        ghBetaBtn: 'GitHub (Public Beta v1)',
+        ghBetaBtn: 'GitHub (Public Beta v2)',
         dlPresetBtn: 'Download CANDY CRUSH! REBUILD (.json)',
         jumpRegexBtn: 'Standalone Regex Packs',
         presetNotesSummary: 'Quick Setup & Language Notes',
+        dlPatchBtn: 'Download gemini4_patch_final.sh',
         dlFullPackBtn: 'Download Full Pack (5-in-1)',
         singleFilesSummary: (n) => `Individual Script Files (${n} scripts)`,
         viewBtn: 'View',
@@ -87,26 +89,28 @@ function getChapters(lang) {
                 id: 'preset',
                 num: '02',
                 title: 'RP Preset',
-                shortDesc: 'CANDY CRUSH! REBUILD — authorial preset for living prose, logic & pacing',
-                status: 'Release',
+                shortDesc: 'CANDY CRUSH! REBUILD — sharp, modular preset for living prose, logic & pacing',
+                status: 'GLOBAL Release',
                 filled: true,
                 art: 'assets/art/preset-grimoire.jpg',
                 artAlt: 'Open grimoire with glowing paper cranes, pocket watch, and inkwell',
                 ratioClass: 'ratio-3-2',
-                placeholderTitle: 'CANDY CRUSH! REBUILD — Roleplay Preset for SillyTavern',
-                placeholderText: 'Rebuilt from scratch for Chat Completion & Gemini: features a thoughtful GM Brain planner, two prose formats (classic book novel or expressive script), customizable writing style, autonomous Living World with synced parallel storylines, five regex-powered visual modules, and complete English + Russian READ ME chapters built right into the toggle list.',
+                placeholderTitle: 'CANDY CRUSH! REBUILD — Swiss Army Knife for SillyTavern RP',
+                placeholderText: 'Rebuilt from scratch to be twice as light and twice as sharp. Inside the box: a proactive GM Brain that plans chronology, secrets, and character motives before writing a single word (killing parroting and yes-man NPCs), two distinct prose formats (book-grade Classic or punchy Scenario), a bendable Writing Style block, a breathing Living World with synced parallel storylines, five lightweight regex-powered visual modules, a clean unified DATABASE shelf, and an out-of-the-box Gemini bypass combo. Updated GLOBAL build with bugfixes and cleaned-up toggles — full EN & RU Read Me chapters live right inside the preset at zero token cost.',
                 presetHref: 'downloads/preset/CANDY_CRUSH_REBUILD.json',
-                presetDownloadName: 'CANDY CRUSH! REBUILD.json',
+                presetDownloadName: 'CANDY CRUSH! REBUILD (GLOBAL).json',
                 presetTags: [
                     'Chat Completion · Gemini',
+                    'Updated GLOBAL Build',
                     'Full EN / RU Read Me Inside',
-                    '2 Prose Formats',
+                    'GM Brain + 2 Prose Formats',
                     '5 Visual Modules',
                     'Clean Bypass',
                 ],
                 presetNotes: [
                     'Import the downloaded JSON file via Chat Completion Presets in SillyTavern.',
                     'All internal prompts are written in clean English, and full English READ ME chapters sit right at the top of the toggle list (switched OFF by default so they cost zero tokens — tap the pencil icon anytime to read!). Playing in English? Simply keep the Russian language toggle OFF.',
+                    'Keep GM Brain, Sugar Rush (Prefill), and the single-line GEMINI ENGINE toggle switched ON together for smooth reasoning and fewer false refusals on Gemini.',
                     'All four companion visual Regex Theme Packs (Chameleon, Cinema Cut, Tarot Arcana, Obsidian Terminal) are available with live previews in the next section — keep only ONE pack enabled at a time.',
                 ],
             },
@@ -231,13 +235,13 @@ function getChapters(lang) {
                 num: '05',
                 title: 'Extensions',
                 shortDesc: 'Modular character, world, Gacha, Swipes & AU studio for SillyTavern (EN / RU)',
-                status: 'Public Beta v1',
+                status: 'Public Beta v2',
                 filled: true,
                 art: 'assets/art/forge-astrolabe.jpg',
                 artAlt: 'Brass astrolabe, carved key, and warm lantern among night violets',
                 ratioClass: 'ratio-1-1',
-                placeholderTitle: 'NexusMatch Forge [Public Beta v1] — Character, World & Scenario Studio',
-                placeholderText: 'My flagship public SillyTavern extension with a 100% native English & Russian UI: Hero & World Swipes, 1★–5★ Astral Gacha & Soul Altar, Character from Photo (Vision), Blitz Interview, Concept Art Bureau, safe AU Porter, and full V2 Editor. Explore the complete English interactive guide online or grab the illustrated PDF below.',
+                placeholderTitle: 'NexusMatch Forge [Public Beta v2] — Character, World & Scenario Studio',
+                placeholderText: 'My flagship public SillyTavern extension with a 100% native English & Russian UI: Infinite Hero & World Swipes, 1★–5★ Astral Gacha & Soul Alchemy Altar with Ascension, Character from Art & Music (Vision + Audio Vault), Blitz Interview, Concept Art Bureau, safe AU Porter, Native SD + SillyImages support, and full V2 Editor. Explore the interactive guide online or grab the illustrated PDF below.',
                 guideHref: 'nexus-match-forge-en.html',
                 pdfHref: 'downloads/guides/NexusMatch_Forge_EN_Guide.pdf',
                 pdfDownloadName: 'NexusMatch_Forge_EN_Guide.pdf',
@@ -247,13 +251,51 @@ function getChapters(lang) {
                 id: 'misc',
                 num: '06',
                 title: 'Misc & Notes',
-                shortDesc: 'Guides, card templates, handy snippets & idea archive',
-                status: 'Archive',
+                shortDesc: 'Handy patches, terminal guides, templates & creator notes',
+                status: 'Patch · Gemini 4',
+                filled: true,
                 art: 'assets/art/welcome-mobile.jpg',
                 artAlt: 'Stone steps among lavender leading to an oak tower door with a lantern',
                 ratioClass: 'ratio-3-2',
-                placeholderTitle: 'Extra Shelf & Notes',
-                placeholderText: 'An open shelf reserved for future experiments, templates, and roleplay notes.',
+                placeholderTitle: 'Useful Tools, Patches & Setup Notes',
+                placeholderText: 'Practical scripts and step-by-step notes for keeping SillyTavern smooth on both Android and desktop.',
+                miscNotes: [
+                    {
+                        title: 'SillyTavern Patch for the Gemini 4 Lineup',
+                        badge: 'Neon · Hydrogen · Carbon · Argon',
+                        desc: 'A single-file patch that adds gemini-4-neon, gemini-4-hydrogen, gemini-4-carbon, and gemini-4-argon to SillyTavern with 1M context, image/video/audio inlining, Web Search, proper thinking levels (low / medium / high / xhigh via Reasoning Effort), thoughtSignature support, and prefill protection. Automatically backs up original files and creates a one-command restore script.',
+                        tags: [
+                            '1M Context & Media',
+                            'Thinking: low / med / high / xhigh',
+                            'Auto-Backup & Safe Rollback',
+                            'Android (Termux) & PC',
+                        ],
+                        dlHref: 'downloads/patches/gemini4_patch_final.sh',
+                        dlName: 'gemini4_patch_final.sh',
+                        guides: [
+                            {
+                                title: 'Install on PC (Windows / macOS / Linux via Terminal)',
+                                steps: [
+                                    'Download gemini4_patch_final.sh using the button above — your browser will save it straight into your Downloads folder.',
+                                    'Open a Terminal inside your SillyTavern folder. On Windows, right-click inside your SillyTavern folder and choose "Open Git Bash here" (Git for Windows includes bash). On macOS or Linux, open the built-in Terminal and navigate to your SillyTavern folder:<code class="note-cmd">cd ~/SillyTavern</code>',
+                                    'Run the downloaded patch script from your Downloads folder:<code class="note-cmd">bash ~/Downloads/gemini4_patch_final.sh</code>',
+                                    'Using Windows PowerShell instead of Git Bash? Open PowerShell inside your SillyTavern folder and run:<code class="note-cmd">&amp; "C:\\Program Files\\Git\\bin\\bash.exe" "$env:USERPROFILE\\Downloads\\gemini4_patch_final.sh"</code>',
+                                    'Restart SillyTavern and refresh the browser tab. To use xhigh reasoning on Neon or Hydrogen, set Reasoning Effort to Maximum. Need to undo? Run:<code class="note-cmd">bash ~/restore_st_gemini4_backup.sh</code>',
+                                ],
+                            },
+                            {
+                                title: 'Install on Android (Termux)',
+                                steps: [
+                                    'Download gemini4_patch_final.sh using the button above — your browser saves it straight into your phone Downloads folder.',
+                                    'Open Termux. If you have not granted storage access yet, run once and allow access:<code class="note-cmd">termux-setup-storage</code>',
+                                    'Run the patch straight from Downloads:<code class="note-cmd">bash ~/storage/downloads/gemini4_patch_final.sh</code>',
+                                    'Restart SillyTavern and refresh the page. If you ever want to roll back to original files:<code class="note-cmd">bash ~/restore_st_gemini4_backup.sh</code>',
+                                ],
+                            },
+                        ],
+                        aiHelpNote: 'Finding terminal commands tricky or unsure about any step? Just copy this guide (or your terminal message) and ask any AI assistant to explain everything step by step for your exact device.',
+                    },
+                ],
             },
         ];
     }
@@ -278,26 +320,28 @@ function getChapters(lang) {
             id: 'preset',
             num: '02',
             title: 'Пресет',
-            shortDesc: 'Авторский РП-пресет CANDY CRUSH! REBUILD для живой прозы, логики и хода времени',
-            status: 'Релиз',
+            shortDesc: 'CANDY CRUSH! REBUILD — легкий и точный пресет для живой прозы, логики и ритма',
+            status: 'GLOBAL Релиз',
             filled: true,
             art: 'assets/art/preset-grimoire.jpg',
             artAlt: 'Раскрытый гримуар со светящимися журавликами, карманными часами и чернильницей',
             ratioClass: 'ratio-3-2',
-            placeholderTitle: 'CANDY CRUSH! REBUILD — авторский пресет для SillyTavern',
-            placeholderText: 'Пересобранный с нуля легкий и гибкий пресет (Chat Completion / Gemini): вдумчивый мозг мастера GM Brain, два формата текста на выбор (книжная классика или сценарий), настраиваемый писательский стиль, живой мир с параллельными сюжетными линиями, пять визуальных модулей на регексах и подробный двуязычный гид READ ME (RU / EN) прямо внутри тоглов.',
+            placeholderTitle: 'CANDY CRUSH! REBUILD — швейцарский нож для живого РП в SillyTavern',
+            placeholderText: 'Пересобранный с нуля, вдвое более лёгкий и собранный пресет для Chat Completion и Gemini. Внутри коробки: проактивный мозг мастера GM Brain, который сверяет хронологию, секреты и мотивы героев до первой строчки (убивая «попугая» и подхалимаж NPC), два формата прозы на выбор (книжная классика или живой сценарий), пластичный блок писательского стиля, дышащий Живой мир с синхронными параллельными ветками, пять лёгких визуальных модулей на регексах, единая полка канона DATABASE и чистая связка обхода для Gemini. Обновлённая сборка GLOBAL с исправленными мелкими багами и почищенными тоглами — подробные главы READ ME (RU / EN) вшиты прямо внутрь и не тратят токены.',
             presetHref: 'downloads/preset/CANDY_CRUSH_REBUILD.json',
-            presetDownloadName: 'CANDY CRUSH! REBUILD.json',
+            presetDownloadName: 'CANDY CRUSH! REBUILD (GLOBAL).json',
             presetTags: [
                 'Chat Completion · Gemini',
+                'Обновлённая сборка GLOBAL',
                 'RU / EN Read Me внутри',
-                '2 формата текста',
+                'GM Brain + 2 формата',
                 '5 визуальных модулей',
-                'Вшитые регексы',
+                'Чистый обход',
             ],
             presetNotes: [
                 'Импортируйте скачанный JSON-файл в настройках Chat Completion Presets в SillyTavern.',
                 'Все справочные блоки READ ME по умолчанию выключены и не тратят токены — открывайте их значком карандаша, когда захотите прочитать подсказки на русском или английском.',
+                'Держите включёнными вместе GM Brain, Sugar Rush (Prefill) и пустой тогл GEMINI ENGINE — эта связка сохраняет живое мышление и защищает от случайных отказов Gemini.',
                 'В соседнем разделе Регексы собраны все четыре авторских набора оформления карточек (Хамелеон, Кино, Таро, Терминал) с живыми примерами и отдельными файлами — держите включенным только один выбранный набор.',
             ],
         },
@@ -422,13 +466,13 @@ function getChapters(lang) {
             num: '05',
             title: 'Расширения',
             shortDesc: 'Первое публичное расширение для создания персонажей, миров и сценариев (RU / EN)',
-            status: 'Public Beta v1',
+            status: 'Public Beta v2',
             filled: true,
             art: 'assets/art/forge-astrolabe.jpg',
             artAlt: 'Латунная астролябия, резной ключ и теплый фонарь среди ночных фиалок',
             ratioClass: 'ratio-1-1',
-            placeholderTitle: 'NexusMatch Forge [Public Beta v1] — студия персонажей, миров и сценариев',
-            placeholderText: 'Моё первое публичное расширение для SillyTavern: иллюстрированный разбор всех режимов, кнопочек и возможностей кузницы в интерактивном веб-путеводителе, PDF-руководство и ссылка на установку.',
+            placeholderTitle: 'NexusMatch Forge [Public Beta v2] — студия персонажей, миров и сценариев',
+            placeholderText: 'Моё первое публичное расширение для SillyTavern: бесконечные свайпы, Астральная Гача и Возвышение в Алтаре, образ по арту и музыке с личной фонотекой, встроенный SD и SillyImages, Блиц, AU и V2-редактор. Ниже — интерактивный веб-путеводитель, PDF-руководство и ссылка на GitHub.',
             guideHref: 'nexus-match-forge.html',
             pdfHref: 'downloads/guides/NexusMatch_Forge_RU_Guide.pdf',
             pdfDownloadName: 'NexusMatch_Forge_RU_Guide.pdf',
@@ -438,13 +482,51 @@ function getChapters(lang) {
             id: 'misc',
             num: '06',
             title: 'Прочее и заметки',
-            shortDesc: 'Памятки, шаблоны карточек, полезные мелочи и архив идей',
-            status: 'Архив',
+            shortDesc: 'Полезные патчи, инструкции для терминала, шпаргалки и заметки',
+            status: 'Патч · Gemini 4',
+            filled: true,
             art: 'assets/art/welcome-mobile.jpg',
             artAlt: 'Каменные ступени среди лаванды к дубовой двери башни с фонарем',
             ratioClass: 'ratio-3-2',
-            placeholderTitle: 'Дополнительный архив пока пуст',
-            placeholderText: 'Свободная полка под любые будущие находки, шпаргалки и авторские материалы.',
+            placeholderTitle: 'Полезные патчи и заметки по настройке',
+            placeholderText: 'Практичные скрипты и понятные пошаговые инструкции для комфортной работы SillyTavern на Android и ПК.',
+            miscNotes: [
+                {
+                    title: 'Патч SillyTavern для всей линейки Gemini 4',
+                    badge: 'Neon · Hydrogen · Carbon · Argon',
+                    desc: 'Один скрипт добавляет в меню и движок SillyTavern модели gemini-4-neon, gemini-4-hydrogen, gemini-4-carbon и gemini-4-argon: контекст 1M, отправку фото, видео и аудио, Web Search, корректные уровни мышления (low / medium / high / xhigh через Reasoning Effort), подписи мыслей thoughtSignature и защиту префилла. Перед изменением файлов патч автоматически создаёт резервную копию оригиналов и скрипт быстрого отката.',
+                    tags: [
+                        'Контекст 1M и медиа',
+                        'Мышление: low / med / high / xhigh',
+                        'Авто-бэкап и быстрый откат',
+                        'Android (Termux) и ПК',
+                    ],
+                    dlHref: 'downloads/patches/gemini4_patch_final.sh',
+                    dlName: 'gemini4_patch_final.sh',
+                    guides: [
+                        {
+                            title: 'Установка на ПК (Windows / macOS / Linux через Терминал)',
+                            steps: [
+                                'Нажмите кнопку выше и скачайте файл gemini4_patch_final.sh — браузер сохранит его в вашу стандартную папку Загрузки (Downloads).',
+                                'Откройте терминал в папке с SillyTavern. На Windows удобнее всего нажать правой кнопкой внутри папки SillyTavern и выбрать «Open Git Bash here» (Git for Windows уже включает bash). На macOS и Linux откройте обычный Терминал и перейдите в папку Таверны:<code class="note-cmd">cd ~/SillyTavern</code>',
+                                'Запустите скачанный патч из папки Загрузки одной командой:<code class="note-cmd">bash ~/Downloads/gemini4_patch_final.sh</code>',
+                                'Если на Windows вы используете обычный PowerShell вместо Git Bash, перейдите в папку SillyTavern и выполните:<code class="note-cmd">&amp; "C:\\Program Files\\Git\\bin\\bash.exe" "$env:USERPROFILE\\Downloads\\gemini4_patch_final.sh"</code>',
+                                'Перезапустите SillyTavern и обновите вкладку браузера. Для режима xhigh у Neon и Hydrogen выберите Reasoning Effort -> Maximum. Если понадобится вернуть оригинальные файлы:<code class="note-cmd">bash ~/restore_st_gemini4_backup.sh</code>',
+                            ],
+                        },
+                        {
+                            title: 'Установка на Android (Termux)',
+                            steps: [
+                                'Нажмите кнопку выше и скачайте файл gemini4_patch_final.sh — браузер сохранит его прямо в папку «Загрузки» (Downloads) на телефоне.',
+                                'Откройте Termux. Если вы ещё ни разу не выдавали доступ к памяти устройства, выполните один раз и подтвердите запрос:<code class="note-cmd">termux-setup-storage</code>',
+                                'Запустите патч прямо из папки Загрузки:<code class="note-cmd">bash ~/storage/downloads/gemini4_patch_final.sh</code>',
+                                'Перезапустите SillyTavern и обновите страницу. Если захотите откатить изменения обратно к оригиналам:<code class="note-cmd">bash ~/restore_st_gemini4_backup.sh</code>',
+                            ],
+                        },
+                    ],
+                    aiHelpNote: 'Если терминал и команды кажутся вам сложными или что-то пошло не так — просто скопируйте эту инструкцию (или текст ошибки из терминала) и попросите любую нейросеть подробно объяснить всё простыми словами под ваше устройство.',
+                },
+            ],
         },
     ];
 }
@@ -671,6 +753,41 @@ document.addEventListener('DOMContentLoaded', () => {
                 : '';
 
             actionsHtml = `<div class="regex-packs-grid">${packsHtml}</div>${helpHtml}`;
+        } else if (Array.isArray(chapter.miscNotes)) {
+            const notesCardsHtml = chapter.miscNotes.map((note) => {
+                const tagsHtml = Array.isArray(note.tags)
+                    ? `<div class="preset-tags">${note.tags.map((t) => `<span class="preset-tag">${t}</span>`).join('')}</div>`
+                    : '';
+                const guidesHtml = Array.isArray(note.guides)
+                    ? note.guides.map((g, idx) => `
+                        <details class="site-spoiler"${idx === 0 ? ' open' : ''}>
+                            <summary><span>${g.title}</span><span class="spoiler-chevron">${CHEVRON_ICON}</span></summary>
+                            <div class="spoiler-content">
+                                <ol class="note-steps">${g.steps.map((s) => `<li>${s}</li>`).join('')}</ol>
+                            </div>
+                        </details>
+                    `).join('')
+                    : '';
+                const aiHelpHtml = note.aiHelpNote
+                    ? `<div class="note-callout">${note.aiHelpNote}</div>`
+                    : '';
+                return `
+                    <div class="misc-card">
+                        <div class="misc-card-head">
+                            <h4 class="misc-card-title">${note.title}</h4>
+                            ${note.badge ? `<span class="regex-pack-badge">${note.badge}</span>` : ''}
+                        </div>
+                        <p class="misc-card-desc">${note.desc}</p>
+                        ${tagsHtml}
+                        <div class="chapter-actions">
+                            <a href="${note.dlHref}" download="${note.dlName}" class="enter-btn action-btn-primary">${DL_ICON}<span>${ui.dlPatchBtn}</span></a>
+                        </div>
+                        ${guidesHtml}
+                        ${aiHelpHtml}
+                    </div>
+                `;
+            }).join('');
+            actionsHtml = `<div class="misc-cards-grid">${notesCardsHtml}</div>`;
         }
 
         chapterViewer.innerHTML = `
