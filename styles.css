@@ -499,6 +499,8 @@ body.gate-locked {
 
 .chapter-body {
     padding: 24px 22px 28px;
+    min-width: 0;
+    max-width: 100%;
 }
 
 .chapter-kicker {
@@ -521,6 +523,8 @@ body.gate-locked {
 
 .chapter-placeholder {
     padding: 18px;
+    min-width: 0;
+    max-width: 100%;
     background: var(--bg-elevated);
     border: 1px dashed var(--line-subtle);
     border-radius: var(--radius-md);
@@ -695,13 +699,17 @@ body.gate-locked {
 
 .misc-cards-grid {
     display: grid;
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 14px;
     margin-top: 16px;
+    min-width: 0;
+    max-width: 100%;
 }
 
 .misc-card {
     padding: 15px;
+    min-width: 0;
+    max-width: 100%;
     background: var(--bg-surface);
     border: 1px solid var(--line-subtle);
     border-radius: var(--radius-md);
@@ -729,11 +737,18 @@ body.gate-locked {
     font-size: 13.5px;
     color: var(--text-muted);
     line-height: 1.6;
+    overflow-wrap: break-word;
 }
 
 .note-steps {
     margin: 0;
     padding-left: 18px;
+    min-width: 0;
+    max-width: 100%;
+}
+
+.note-steps li {
+    overflow-wrap: break-word;
 }
 
 .note-steps li + li {
@@ -742,6 +757,7 @@ body.gate-locked {
 
 .note-cmd {
     display: block;
+    max-width: 100%;
     margin-top: 6px;
     padding: 8px 10px;
     font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
@@ -751,14 +767,16 @@ body.gate-locked {
     background: var(--bg-main);
     border: 1px solid var(--line-soft);
     border-radius: var(--radius-sm);
-    overflow-x: auto;
-    white-space: pre;
+    white-space: pre-wrap;
+    overflow-wrap: anywhere;
+    word-break: break-word;
     user-select: all;
 }
 
 .note-callout {
     margin-top: 14px;
     padding: 11px 13px;
+    max-width: 100%;
     font-size: 13px;
     line-height: 1.58;
     color: var(--text-main);
@@ -766,6 +784,53 @@ body.gate-locked {
     border: 1px solid var(--line-subtle);
     border-left: 2px solid var(--accent-gold);
     border-radius: var(--radius-sm);
+    overflow-wrap: break-word;
+}
+
+@media (max-width: 520px) {
+    .topbar-inner {
+        padding: 10px 12px;
+        gap: 8px;
+    }
+
+    .brand {
+        font-size: 14px;
+        gap: 6px;
+        letter-spacing: 0.04em;
+        white-space: nowrap;
+        flex-shrink: 0;
+    }
+
+    .topbar-actions {
+        gap: 5px;
+        flex-shrink: 0;
+    }
+
+    .topbar-actions .ghost-btn {
+        min-height: 32px;
+        padding: 5px 8px;
+        gap: 4px;
+        font-size: 11px;
+        white-space: nowrap;
+    }
+
+    .topbar-actions .ghost-btn svg {
+        width: 13px;
+        height: 13px;
+        flex-shrink: 0;
+    }
+
+    .chapter-body {
+        padding: 18px 14px 22px;
+    }
+
+    .chapter-placeholder {
+        padding: 14px;
+    }
+
+    .misc-card {
+        padding: 12px;
+    }
 }
 
 .regex-packs-grid {
